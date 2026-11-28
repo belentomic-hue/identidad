@@ -1,19 +1,13 @@
-# MEMORIA · Identidad
+# MEMORIA · Identidad Personal
 
-## Decisión vigente · 2026-11-28
+## Lo que ya encontré
 
-El portafolio se apoya en el video de infancia, las seis facetas y la red de apoyo para llegar a mi mirada profesional. La colorimetría y los referentes conectan esa mirada con materiales, espacios y atmósferas.
+Me reconozco en cuatro movimientos que se repiten al diseñar: observar, comprender, experimentar y transformar. Las seis facetas del portafolio permiten mirar esos movimientos desde mi historia. La curiosidad, la imaginación y la adaptación abren preguntas y perspectivas. La sensibilidad, la contradicción y la transformación explican cómo leo una atmósfera, cómo trabajo con tensiones y qué espero de una idea con el tiempo.
 
-## Pendientes
+## Decisiones del recorrido
 
-- Incorporar el archivo de video y seleccionar fotografías para la cronología y la red de apoyo.
-- Resolver la frase de portada y escribir el cierre de formación.
-- Seleccionar proyectos, reunir sus imágenes y conectar el menú con esa sección.
-- Revisar en navegador el recorrido móvil, el teclado, el sonido y la legibilidad de los cuerpos de texto.
+El video abre el archivo de infancia. La cronología pone en relación recuerdos y facetas. La red de apoyo reconoce lo que aprendí con otros. Los sueños y el puntillismo enlazan con la atención al detalle. La colorimetría y los tres referentes llevan esa mirada al espacio y la materia.
 
-<details>
-<summary>Material e ideas de partida</summary>
+## Material pendiente
 
-El esquema inicial incluía cronología, red de apoyo, sueños de niña, observación, mirada humana, creencias, colorimetría, referentes, oficios y proyectos. El prototipo concreta parte de esa secuencia. Las secciones de creencias, oficios y proyectos siguen abiertas en el desarrollo editorial.
-
-</details>
+Queda incorporar el video y las imágenes del archivo, completar la formación que aún no tiene contenido visual y decidir qué proyectos del propio portafolio entrarán en el recorrido. Falta verificar en navegador cómo queda la edición de texto en móvil y escritorio.
