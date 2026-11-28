@@ -1,15 +1,13 @@
-# CRITERIO · Identidad
+# CRITERIO · Identidad Personal
 
-## Decisión vigente · 2026-11-28
+## Voz y ritmo
 
-La web abre con una escena autobiográfica y avanza hacia mi manera de observar, mi formación y mi trabajo. Cada recuerdo debe ayudar a entender una decisión creativa, un interés o una capacidad que pueda reconocerse en el portafolio.
+Escribo en primera persona. Busco una voz íntima y precisa, con espacio para el asombro. La escritura puede sugerir una sensación y al mismo tiempo explicar qué estoy mirando o qué decisión me importa. Cada tarjeta se lee por sí sola y cada texto de transición aporta algo al recorrido que lo precede.
 
-## Edición
+## Relación entre lo personal y lo profesional
 
-- Mantener la primera persona y las imágenes concretas.
-- Asociar cada tarjeta de la cronología a un recuerdo o faceta legible por sí sola.
-- Dar a los proyectos una entrada directa cuando exista la selección definitiva.
-- Usar la tipografía de portada como elemento expresivo y comprobar la legibilidad del texto reducido en pantallas pequeñas.
-- Usar las interacciones para revelar contenido o facilitar la navegación. Comprobar el recorrido con teclado antes de dar una sección por terminada.
+El archivo de infancia y la red de apoyo tienen lugar porque iluminan mi manera de trabajar. Mi postura se hace más clara cuando una palabra como «sensibilidad» se vincula con lo que percibo en la luz, la materia o las huellas de un lugar. Las fichas de obra se incorporarán a partir del material que ya tenga seleccionado para el portafolio.
 
-El texto visible vive en [narrativa.md](narrativa.md) y el comportamiento, en [estructura.md](estructura.md).
+## Continuidad visual
+
+La composición editorial, el espacio en blanco y los tamaños de texto definidos forman parte del ritmo. La portada sostiene la entrada y las tarjetas concentran las facetas en fragmentos breves. El desarrollo más extenso vive en la documentación. La [estructura](estructura.md) registra el comportamiento de cada sección.
