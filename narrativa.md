@@ -1,79 +1,87 @@
-# NARRATIVA · Identidad
+# NARRATIVA · Identidad Personal
 
-**Versión 0.1 · 2026-11-28**
-
-Textos del [prototipo](index.html), organizados según su aparición. Los encabezados de este documento sirven para localizar cada fragmento.
+Textos del [portafolio](index.html), agrupados según el recorrido.
 
 ## Portada
 
-MI IDENTIDAD
+**MI IDENTIDAD**
 
-## Cronología · seis facetas
+Una vez pelolais, siempre pelolais. En el Chile de los dos mil, «pelolais» era una manera de encasillar a ciertas niñas. Hoy vuelvo a esa palabra para mirar la distancia entre cómo me leían y cómo he aprendido a contarme.
 
-### 01. La curiosidad
+## Cronología
 
-Nunca he sabido mirar las cosas sin preguntarme por su origen. Hasta lo más cotidiano guarda una historia que alguien olvidó cuestionar.
+### Curiosidad
 
-### 02. La imaginación
+Prestar atención me devuelve el asombro. Me pregunto de dónde vienen las cosas y qué valor tienen cuando dejo de darlas por sentadas.
 
-Me gusta reunir aquello que nació separado. Entre dos ideas que aparentemente no se conocen, suelo encontrar una tercera que todavía no existe.
+### Imaginación
 
-### 03. La adaptación
+Antes de dibujar un espacio, lo recorro en mi cabeza. Imagino otras relaciones entre lo que ya está ahí y lo que todavía podría existir.
 
-He habitado lugares que desordenaron mis certezas. Qué privilegio el de sentirse extraña y tener que aprender, nuevamente, a mirar el mundo.
+### Adaptación
 
-### 04. La sensibilidad
+Cuando algo desordena mis certezas, pruebo mirarlo desde otro lugar. Cambiar de perspectiva me permite cambiar también de idea.
 
-Me conmueve lo que apenas se manifiesta: una pausa, una textura, la intención detrás de un gesto. Lo invisible también tiene formas de hacerse presente.
+### Sensibilidad
 
-### 05. La contradicción
+En los lugares que guardan historia percibo huellas en la luz, la materia y el silencio. Mirarlas de cerca cambia el significado que les doy.
 
-Construyo con la precisión de quien teme al caos y experimento con la libertad de quien lo necesita. Entre ambas cosas encuentro mi equilibrio.
+### Contradicción
 
-### 06. La transformación
+Necesito la precisión para construir y la libertad para descubrir. Entre ambas encuentro posibilidades que una sola forma de mirar dejaría fuera.
 
-No me interesa que mis ideas permanezcan intactas. Prefiero que respiren, que otros las cuestionen y que el tiempo les enseñe nuevas maneras de existir.
+### Transformación
 
-### Elegir el diseño
+Me interesa lo que el tiempo hace con una idea. Al volver a ella, puedo reconocer lo que ha cambiado y darle un sentido distinto.
 
-Encontré en el diseño un lugar para reunir mis intereses.
+**Elegir el diseño.** Encontré en el diseño un lugar para reunir mis intereses.
 
-### Experimentar
+**Experimentar.** Probar distintas formas me permitió descubrir lo que buscaba.
 
-Probar distintas formas me permitió descubrir lo que buscaba.
-
-### Hoy
-
-Sigo aprendiendo a comprender antes de diseñar.
+**Hoy.** Sigo aprendiendo a comprender antes de diseñar.
 
 ## Mi red de apoyo
 
-En distintas épocas, alguien me dio espacio para probar, me hizo una pregunta difícil o me acompañó mientras volvía a empezar.
+Cuando miro mi historia, aparecen las personas que me dieron espacio para probar, me hicieron preguntas que todavía me acompañan o estuvieron cerca mientras volvía a empezar. En mi familia, mis amistades y mis profesores reconozco distintas maneras de haber aprendido a confiar en mi mirada.
 
-Las personas que me ayudaron a confiar en mi manera de mirar
+Familia, amistades, profesores, compañeros y personas que me inspiran.
 
 ## Así imagino
 
-Me gusta tener una estructura desde la que pueda perderme un poco. Puedo pasar mucho tiempo ajustando un detalle y, de pronto, descubrir que un gesto espontáneo le da sentido a todo.
+Me gusta tener una estructura desde la que pueda perderme un poco. Investigo para entender qué sostiene una situación. Después dibujo, pruebo y vuelvo sobre las decisiones cuando aparece algo que no había visto.
 
-Diseñar comienza por comprender. Antes de dibujar un espacio, me interesa saber cómo se siente estar ahí. Qué hace que alguien se quede. Qué lo inquieta lo suficiente como para hacerse una pregunta.
+Diseñar comienza por comprender. Antes de intervenir un espacio me pregunto cómo se siente estar ahí, qué hace que alguien se quede y qué puede darle confianza para habitarlo a su manera.
 
-Me gusta volver a las cosas que hice y encontrar en ellas algo que todavía puede cambiar.
+El detalle me permite ser precisa y la experimentación me ayuda a soltar esa precisión cuando deja de servir. Me interesa hacer cosas que puedan cambiar de sentido con el tiempo y seguir teniendo valor.
 
 ## Gracias a ello imaginé
 
-Vuelvo a mis sueños de niña y a la paciencia del puntillismo. Un punto parece poca cosa. Cuando me alejo, empiezo a ver la imagen que fui haciendo sin saber todavía cómo iba a terminar.
+Vuelvo a lo que imaginaba de niña y a la paciencia del puntillismo. De cerca puedo quedarme en un punto. Al alejarme, veo lo que ese punto hace junto a los demás. Ese movimiento entre el detalle y el conjunto sigue presente en mi manera de imaginar.
 
 ## Lo que observo
 
-Me fijo en cómo cambia una habitación con la luz, en las pausas de una conversación y en los objetos que alguien decide conservar. A veces intuyo que algo importa y solo entiendo por qué cuando vuelvo a mirarlo.
+Observo cómo cambia una habitación con la luz, qué recuerda alguien de un lugar y qué objetos decide conservar. Muchas veces entiendo el valor de un detalle al volver a mirarlo.
+
+## Mi colorimetría
+
+| Color | Materia | Sensación | Intención |
+| --- | --- | --- | --- |
+| Negro humo | Carbón | Misterio | Detener la mirada |
+| Gris piedra | Piedra | Calma | Dar espacio |
+| Tierra | Arcilla | Cercanía | Volver al cuerpo |
+| Rosa empolvado | Yeso | Intimidad | Acercar |
+| Verde ceniza | Musgo | Refugio | Sostener |
 
 ## El mundo humano
 
-Me intriga cómo aprendemos a vernos a través de los demás. Volver a la infancia me ayuda a reconocer de dónde vienen algunas de las historias que me cuento y a preguntarme cuáles todavía me sirven.
+Me intriga cómo aprendemos a mirarnos a través de los demás. Volver a mi historia me deja ver cuánto de lo que interpreto viene de lo que aprendí a atender. Esa pregunta también entra en mi trabajo cuando intento comprender cómo otra persona vive un espacio.
 
-## Textos pendientes
+## Referentes
 
-- Revisar la frase de portada, cuyo espacio sigue vacío en el prototipo.
-- Escribir el texto de formación y sustituir el texto provisional del cierre Universidad Católica.
-- Redactar las fichas de proyectos cuando esté definida la selección.
+Casa Alférez, Casa Volta y Maroma. Sus lecturas están en [referentes.md](referentes.md).
+
+## Universidad Católica
+
+En mi formación fui encontrando un lugar para intereses que hasta entonces miraba por separado. El diseño me permitió reunir la atención al espacio, la curiosidad por la materia y las preguntas que me hago sobre cómo vivimos.
+
+Sigo aprendiendo a relacionar lo que observo con lo que hago. Me interesan los espacios donde la materia, la luz y la manera de recibir a alguien cambian la experiencia de estar ahí. Quiero seguir diseñando desde esa atención.
