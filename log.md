@@ -2,6 +2,10 @@
 
 Entradas de la más reciente a la más antigua.
 
+## 2026-11-28 · Alcance del portafolio
+
+- Se explicitó en el README que el repositorio está dedicado a Identidad Personal. Se revisaron la documentación, sus enlaces y el prototipo.
+
 ## 2026-11-28 · Primera versión documentada
 
 - Incorporación del prototipo de «Mi identidad», con estilos y JavaScript integrados.
