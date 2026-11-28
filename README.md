@@ -1,6 +1,6 @@
 # Identidad · Belén Tomic
 
-Portafolio web que recorre mi historia, mi forma de observar y cómo ambas informan mi trabajo como diseñadora.
+Este repositorio está dedicado a mi portafolio web de Identidad Personal. Recorre mi historia, mi forma de observar y cómo ambas informan mi trabajo como diseñadora.
 
 ## Abrir el prototipo
 
