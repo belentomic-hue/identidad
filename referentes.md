@@ -1,15 +1,13 @@
-# REFERENTES · Identidad
+# REFERENTES · Identidad Personal
 
-## Referentes del prototipo
+## Casa Alférez
 
-| Referente | Qué quiero observar |
-| --- | --- |
-| Casa Alférez | Cómo la luz, la escala y la materia cambian la percepción del interior a medida que lo recorremos. |
-| Casa Volta | Cómo la geometría de las bóvedas y la repetición organizan el ritmo del espacio. |
-| Maroma | Cómo la hospitalidad toma forma en los materiales, las texturas y los gestos de acogida. |
+Me interesa cómo el encuentro entre luz, escala y materia cambia la experiencia al avanzar por un interior. Mi lectura parte de lo que se percibe desde el cuerpo y de cómo esa percepción cambia al moverme.
 
-## Referente del archivo de investigación
+## Casa Volta
 
-**Enigma.** Me interesa examinar cómo la secuencia espacial prepara los sentidos y marca el ritmo de una experiencia de hospitalidad.
+Me fijo en el ritmo que pueden producir la forma y la repetición. Me interesa pensar cómo una geometría se vuelve reconocible a través del recorrido y cómo ese orden deja sitio para detenerse.
 
-La próxima revisión puede incorporar una imagen acreditada y una observación propia por cada referente.
+## Maroma
+
+Me interesa la hospitalidad como experiencia espacial. Observo el papel de la materia, las texturas y los gestos de acogida en la manera en que un lugar recibe a alguien. Es una pregunta que también aparece en mi trabajo cuando pienso en cercanía, permanencia y pertenencia.
