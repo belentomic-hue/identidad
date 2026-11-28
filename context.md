@@ -1,17 +1,17 @@
-# CONTEXTO · Identidad
+# CONTEXTO · Identidad Personal
 
-## Origen
+## De dónde nace
 
-Identidad nace en el curso Identidad Personal de Elisava. Volví a mis recuerdos, a las personas que me acompañaron y a los espacios que me enseñaron a prestar atención. Quiero entender qué relación tienen con la forma en que diseño hoy.
+Empecé este portafolio en Identidad Personal, en Elisava. Al volver al video de infancia, a mis primeros dibujos y a las personas que sostuvieron mi formación, encontré una manera de hablar de mi trabajo desde lo que aprendí a observar. El archivo personal me permite reconocer el origen de una pregunta, una sensibilidad o una forma de hacer.
 
-## Propósito
+## Qué quiero comunicar
 
-Quiero que, al recorrer el portafolio, se pueda reconocer mi manera de mirar y después verla en lo que hago. Me interesa el cruce entre hábitat y materia, la hospitalidad y la capacidad de un espacio para producir una experiencia sensorial.
+Quiero que quien vea el portafolio pueda entender qué me mueve a diseñar. Me pregunto qué hace que un lugar invite a quedarse, cómo la luz cambia la percepción de la materia y qué puede hacer que alguien se sienta recibido. Me importa el uso de lo que diseño y el efecto que tiene en quien lo habita. En el cruce entre hábitat, materia y emoción encuentro una dirección para mi trabajo.
 
-## Público
+## Cómo se construye el relato
 
-El recorrido puede abrirlo alguien que todavía no conoce mi trabajo: profesorado, estudios de diseño, posibles colaboradores o clientes. El menú da acceso directo a identidad, observación, formación y proyectos.
+El recorrido va de los recuerdos a la mirada profesional. La cronología sitúa las seis facetas en una historia. La red de apoyo reconoce qué aprendí en relación con otros. La observación, la colorimetría y los referentes permiten reconocer esa sensibilidad en decisiones de espacio, escala y atmósfera. La formación recoge el momento en que esas inquietudes empezaron a reunirse en el diseño.
 
-## Material de partida
+## A quién me dirijo
 
-El video de infancia, la cronología, la red de apoyo y los ejercicios de observación y color forman parte del archivo que estoy reuniendo. El [prototipo](index.html) registra la versión visual de partida. La [memoria](memoria.md) recoge lo que aún hay que resolver.
+Pienso en quien llega por primera vez a mi trabajo, desde una revisión académica hasta un estudio o una posible colaboración. El menú permite entrar por un tema. El recorrido completo permite entender de dónde viene cada tema y cómo se relaciona con los demás.
