@@ -1,18 +1,14 @@
-# Identidad · Belén Tomic
+# Identidad Personal · Belén Tomic
 
-Este repositorio está dedicado a mi portafolio web de Identidad Personal. Recorre mi historia, mi forma de observar y cómo ambas informan mi trabajo como diseñadora.
+Un portafolio sobre cómo llegué a mirar, pensar y diseñar de la manera en que lo hago. La infancia, los vínculos y la formación abren el recorrido. La observación del espacio, la materia, la luz y la hospitalidad le dan continuidad a esa historia.
 
-## Abrir el prototipo
+## Abrir el portafolio
 
-Abre [index.html](index.html) en un navegador. Para reproducir el video de portada, coloca una copia de `infancia.mp4` junto al HTML. El prototipo incluye sus estilos y su JavaScript en el mismo archivo.
+Abre [index.html](index.html) en un navegador. El archivo incluye sus estilos e interacciones. La portada busca `infancia.mp4` junto al HTML.
 
 ## Documentación
 
-- [Contexto](context.md) · origen, propósito y público.
-- [Personalidad](personalidad.md) · mirada creativa y voz.
-- [Narrativa](narrativa.md) · textos del recorrido.
-- [Estructura](estructura.md) · pantallas, navegación e interacciones.
-- [Criterio](criterio.md) · decisiones de diseño y edición.
-- [Referentes](referentes.md) · lecturas de espacios y experiencias.
-- [Memoria](memoria.md) · decisiones y preguntas abiertas.
-- [Registro de cambios](log.md) · evolución del repositorio.
+- [Contexto](context.md) y [personalidad](personalidad.md) desarrollan el origen del portafolio y mi postura de diseño.
+- [Narrativa](narrativa.md) reúne los textos del recorrido. [Estructura](estructura.md) describe cómo se recorren.
+- [Criterio](criterio.md) reúne las decisiones editoriales y visuales. [Referentes](referentes.md) recoge mi lectura de los espacios que ya aparecen en la web.
+- [Memoria](memoria.md) y [registro](log.md) guardan decisiones, cambios y pendientes.
