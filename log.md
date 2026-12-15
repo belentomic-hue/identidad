@@ -1,20 +1,42 @@
-# REGISTRO DE CAMBIOS · Identidad
+# Log
 
-Entradas de la más reciente a la más antigua.
+## 2026-12-15
+- Revisión de todo el material de los proyectos y del documento de fichas.
+- Avatar de puntos: pruebas desde fotos y video; se elige un personaje 3D tierno hecho en código (prueba 1).
+- Portada hecha: avatar de la cintura para arriba, zoom hasta cuerpo entero y caminata que sale por el lado, con los tres textos de presentación. Menú con los apartados (todavía sin enlaces activos).
+- Se crean los archivos de planificación (README, context, criterio, estructura, narrativa, personalidad, referentes, memoria, log).
 
-## 2026-11-28 · Desarrollo editorial del portafolio
+- Portada mejorada: scroll con inercia, el avatar aparece con un pequeño crecimiento, saluda con la mano al llegar (y cada 7 s), camina con más rebote y balanceo, cambia el peso de pie cuando está quieta y mira hacia atrás antes de irse. Las frases entran línea por línea desde una máscara. Se quitan las líneas que separaban las secciones. Textos de bienvenida nuevos (ver `narrativa.md`).
 
-- Se desarrollaron el contexto, la postura de diseño, la narrativa, la estructura, el criterio, la memoria y las lecturas de los referentes de la web.
-- Se revisaron la portada, las seis facetas, la red de apoyo, los textos de observación y el cierre de formación a partir del material de Identidad Personal.
-- Quedan pendientes las imágenes, el video y la verificación visual del recorrido.
+- Textos de la portada reescritos con la voz de mis entregas de Identidad y Referentes (ver «Voz» en `narrativa.md`).
 
-## 2026-11-28 · Alcance del portafolio
+- Menú de apartados: al apretar cada uno se abre un panel que crece desde la esquina (efecto Nocturne) con sus proyectos y la foto de cada uno; video cuando exista. Mantiene tipografías y colores del sitio.
 
-- Se explicitó en el README que el repositorio está dedicado a Identidad Personal. Se revisaron la documentación, sus enlaces y el prototipo.
+- Fondo del menú: al abrir un apartado, el fondo de atrás se vuelve blanco con puntos negros, estipulados como el avatar. El tono es un campo líquido que fluye lento. Encima corre una simulación de fluido simple (grilla de 18 px, incompresible): el cursor le da velocidad y tinta; la corriente arrastra la tinta y los puntos en remolinos, y se calma sola. El trazo del cursor se suaviza para dibujar curvas. El panel tiene una sombra suave y la × del cursor es negra. En el celular no aparece. Los proyectos sin foto muestran un cuadro gris liso.
 
-## 2026-11-28 · Primera versión documentada
+- Panel del menú con el color de cada proyecto: el color que resalta en su imagen, en versión intensa y con letras blancas legibles (nada de crema, blanco ni negro). Club terracota #BD531F, Refugio ocre #A3671F, Azul Studio violeta #7E2E9E, Moda gris suave #72767B. Sin foto, provisorios: MIA cobalto #2E50B8, Orden mental salvia #3D7F59, trabel petróleo #247D8F, Tarot burdeo #8F2447, lentes coral #CC4733, Mi historia índigo #5946B9. Contacto se queda color papel.
 
-- Incorporación del prototipo de «Mi identidad», con estilos y JavaScript integrados.
-- Organización del repositorio con documentos de contexto, personalidad, narrativa, estructura, criterio, memoria y referentes.
-- Documentación del recorrido actual y de las piezas pendientes de formación y proyectos.
-- Pendientes de integrar el video y las imágenes, revisar el cierre editorial y verificar el recorrido en navegador.
+- Disolución de la avatar: si se aprieta un apartado con la avatar en pantalla, se leen sus puntos tal como se ven y se convierten en puntos del fondo. El papel pasa a blanco; los puntos se sueltan de la cabeza hacia abajo y viajan en curva, la mayoría hacia la franja libre a la izquierda del panel. El panel espera 0,7 s para entrar y no tapar la disolución. (avatar.js ahora usa preserveDrawingBuffer para poder leerla.)
+
+- Textos de la portada reescritos: más como presentación, gentiles y abiertos, menos literales (ver narrativa.md).
+
+- Espacios · 01 Club de bienestar · Parte 1 «Cómo nace» (club.js). Un video hecho con los renders corre solo, en bucle, como una cámara que avanza por el club (puerta, recepción, espera, pasillo, pieza, cocina, patio), con un rótulo de lo que se ve. La historia avanza con el scroll en 5 pasos y el video cambia de tamaño en cada uno: apertura (ventana en arco), observar (ventana grande y 8 señales que caen y se ordenan), la base (video chico en la esquina y cifras del trabajo: 21 señales, 5 referentes, 2 fuerzas, 3 horizontes), identificar (pantalla completa: soledad voluntaria) y la visión («¿Y si existiera un lugar fuera de casa…?» · Así nace el club). Todo en español. Referentes que guían: Embers Foundry (cámara por el lugar) y Cho Gi-Seok (piezas sueltas que se ordenan). Imágenes en img/nt/.
+
+- Transición portada → club: la sección del club se monta sobre el último tramo de la portada (margin-top:-100vh). Mientras la avatar sale caminando, llega una nube de puntos desde ese lado y arma el arco; después aparece la imagen adentro y el texto «Club de bienestar». El puntillismo se queda como marco difuso del video en todos sus tamaños: afuera, puntos negros que se desvanecen; adentro, puntos color papel que deshacen el borde de la imagen; el borde respira. La frase 3 de la portada termina en 0,9.
+
+- Transición portada → club, versión 2: se quitó el marco de puntos de las imágenes. Ahora, cuando la avatar va saliendo, se leen sus puntos y ella se oculta; su copia en puntos se suelta de la cabeza a los pies y cae como lluvia por toda la pantalla, de arriba abajo, hasta desaparecer. Ahí aparecen el arco y la información del proyecto. Si se vuelve a subir, la avatar vuelve.
+- Desde el menú: al apretar «Club de bienestar», la foto cuadrada del panel vuela y se transforma en el arco del proyecto (Web Animations), y luego se funde con el video. La portada salta sin recorrerse en los saltos grandes, y su etiqueta se apaga al final.
+
+- Club · Parte 1: nuevo paso «Desde mí» antes de observar (ahora son 6 pasos): el proyecto nace de mi gusto por irme sola por el mundo; tener un lugar cómodo y silencioso fuera de la rutina es «un regalo al alma, sin pedirle nada a nadie y sin que nadie tenga por qué saberlo»; la primera usuaria fui yo. Observar pasa a «Después, mirar».
+
+- Forma única para las imágenes: todas con las cuatro esquinas redondeadas (40 px en escritorio, 24 px en celular). Al bajar solo cambian el tamaño y el lugar, nunca la forma; a pantalla completa queda como una tarjeta grande con 16 px de margen. La foto del panel del menú también va redondeada (28 px) y el vuelo hacia el club conserva la forma. Sombra suave bajo el video.
+
+- Club · Parte 1 más grande: textos y video agrandados para que quede menos fondo y se lea mejor (títulos hasta 108 px, cuerpo hasta 23 px, cifras hasta 140 px; el video ocupa entre 38 % y 46 % del ancho y hasta 84 % del alto).
+
+- La avatar ya no llueve: cuando se rompe, todos sus puntos vuelan en curva hasta «Sobre mí» en el menú (se sueltan de la cabeza a los pies, cada uno con su desvío y su tiempo). «Sobre mí» se enciende mientras los recibe. Después aparece la información del proyecto.
+
+- Club · Parte 1 reescrita (7 pasos): el centro vuelve a ser la investigación y el usuario, como pide New Trends. Se quita «Desde mí»; entran «El encargo» (leer lo que está cambiando) y «Para quién» (adultos que lo cargan todo; Mindful Autonomist; «No huyen de los demás: eligen cuándo encontrarse»; me reconozco en él, pero el club es una comunidad). Datos más precisos (Eenmaal a Somadome, el club en 2035). Visión: «Entiendo el club como un umbral».
+
+## Siguiente
+- Visto bueno del menú.
+- Apartado Espacios: Club de bienestar (New Trends) con recorrido por los renders.

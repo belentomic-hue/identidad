@@ -1,13 +1,15 @@
-# REFERENTES · Identidad Personal
+# Referentes
 
-## Casa Alférez
+Los textos completos de los prompts y los videos están en `portafolio/referentes para el port`.
 
-Me interesa cómo el encuentro entre luz, escala y materia cambia la experiencia al avanzar por un interior. Mi lectura parte de lo que se percibe desde el cuerpo y de cómo esa percepción cambia al moverme.
+| Referente | Qué tomamos | Dónde |
+| --- | --- | --- |
+| Novu London (el zorro) | Personaje que camina, se da vuelta y la cámara se le acerca hasta el busto | Portada y avatar |
+| Noa Ellsworth (busto de puntos) | Personaje hecho de puntos; la cabeza sigue al cursor | Avatar |
+| Embers Foundry | Cámara que se mueve entre dos vistas del mismo lugar con el scroll | Recorrido por los renders |
+| Personajes 3D (muñeco rojo, niño en skate) | Formas redondas, tiernas y esponjosas; caminata con balanceo | Avatar |
+| Nocturne · expanding menu | Panel que crece desde la esquina, con fondo oscuro, lista escalonada y cursor × | Menú de apartados |
+| Cho Gi-Seok | Fotos sueltas que se ordenan | Portadas de apartado (por ver) |
+| Aura | Objeto en 3D que se funde con una foto | Club y lentes (por ver) |
 
-## Casa Volta
-
-Me fijo en el ritmo que pueden producir la forma y la repetición. Me interesa pensar cómo una geometría se vuelve reconocible a través del recorrido y cómo ese orden deja sitio para detenerse.
-
-## Maroma
-
-Me interesa la hospitalidad como experiencia espacial. Observo el papel de la materia, las texturas y los gestos de acogida en la manera en que un lugar recibe a alguien. Es una pregunta que también aparece en mi trabajo cuando pienso en cercanía, permanencia y pertenencia.
+**Se dejan fuera** porque juntos marean: el nombre como ventana (aau*), títulos de partículas (Noa Velden), anillo de miniaturas (Duo), desenfoque de Orla y ciudad en líneas (Horizon).

@@ -1,87 +1,39 @@
-# NARRATIVA · Identidad Personal
+# Narrativa
 
-Textos del [portafolio](index.html), agrupados según el recorrido.
+## Voz (tomada de mis entregas de Identidad y Referentes, bien recibidas en el ramo)
+- Primera persona y postura clara: «Entiendo el diseño como…», «Concibo el espacio como…», «Me mueve…», «Me niego a…».
+- El espacio como escena, recorrido o rito: «un andar guiado hacia la comprensión», «una puesta en escena que invita a cruzarlo».
+- El cuerpo y los sentidos: la luz, la penumbra, el sonido, la temperatura y el peso de la materia tocan directo el cuerpo.
+- Palabras de la casa: refugio, atmósfera, umbral, recorrido, materia honesta, presencia, encuentro, comunidad, memoria, rito compartido.
+- Tensiones que ordenan la frase: incomodar y abrigar, compresión y apertura, protección y exposición.
+- En la web se usa más corto que en las láminas: una idea por frase.
 
-## Portada
+## Portada (versión actual)
+Tono: presentación gentil y abierta, sin explicar de más.
+1. «Hola, / soy Belén.» — Diseño desde lo que se siente: la luz, la materia y la gente que se encuentra.
+2. «Me quedo con lugares / que se recuerdan / con el cuerpo.» — Los que abrigan y a la vez mueven algo. Ahí empieza casi todo lo que hago.
+3. «Pasa, / esto es lo que / voy aprendiendo.» — Espacios, marcas, pantallas y fotos. Recórrelo a tu ritmo.
 
-**MI IDENTIDAD**
+Versión anterior (más literal): «Hola, soy Belén. Diseño espacios donde la emoción marca la pauta.» / «Entiendo el espacio como una escena que invita a cruzarla.» / «Esto es un recorrido. Acompáñame a cruzarlo.»
 
-Una vez pelolais, siempre pelolais. En el Chile de los dos mil, «pelolais» era una manera de encasillar a ciertas niñas. Hoy vuelvo a esa palabra para mirar la distancia entre cómo me leían y cómo he aprendido a contarme.
+## Línea de cada proyecto (borradores en la misma voz)
+- **Club de bienestar:** Un refugio para estar a solas sin pedir permiso: un umbral que apaga la ciudad y devuelve el tiempo al cuerpo.
+- **Habitar el viento:** Un refugio que no le da la espalda al viento: lo deja sonar entre escamas de madera mientras el cuerpo, protegido, contempla la montaña.
+- **Azul Studio × Gimaguas:** Ordenar para que una idea llegue entera: fases, tiempos y personas al servicio de una misma escena.
+- **MIA:** Un espacio digital que acompaña: ordenar lo que se piensa y atravesar lo que se siente, sin juicio.
+- **Orden mental:** Mi propia forma de habitar los días, dibujada para poder mirarla.
+- **trabel:** Un mapa que se dibuja a medida que lo recorro: la memoria de cada viaje vuelta lugar.
+- **Tarot:** Lo que no se puede planear también se puede mirar con calma, en una mesa que cada quien arma.
+- **Shooting moda:** Ocho horas, frío y una locación que no llegó: el cuerpo como escena cuando el lugar falla.
+- **Shooting lentes:** Unos lentes hechos por una compañera, y yo detrás de ellos.
 
-## Cronología
 
-### Curiosidad
-
-Prestar atención me devuelve el asombro. Me pregunto de dónde vienen las cosas y qué valor tienen cuando dejo de darlas por sentadas.
-
-### Imaginación
-
-Antes de dibujar un espacio, lo recorro en mi cabeza. Imagino otras relaciones entre lo que ya está ahí y lo que todavía podría existir.
-
-### Adaptación
-
-Cuando algo desordena mis certezas, pruebo mirarlo desde otro lugar. Cambiar de perspectiva me permite cambiar también de idea.
-
-### Sensibilidad
-
-En los lugares que guardan historia percibo huellas en la luz, la materia y el silencio. Mirarlas de cerca cambia el significado que les doy.
-
-### Contradicción
-
-Necesito la precisión para construir y la libertad para descubrir. Entre ambas encuentro posibilidades que una sola forma de mirar dejaría fuera.
-
-### Transformación
-
-Me interesa lo que el tiempo hace con una idea. Al volver a ella, puedo reconocer lo que ha cambiado y darle un sentido distinto.
-
-**Elegir el diseño.** Encontré en el diseño un lugar para reunir mis intereses.
-
-**Experimentar.** Probar distintas formas me permitió descubrir lo que buscaba.
-
-**Hoy.** Sigo aprendiendo a comprender antes de diseñar.
-
-## Mi red de apoyo
-
-Cuando miro mi historia, aparecen las personas que me dieron espacio para probar, me hicieron preguntas que todavía me acompañan o estuvieron cerca mientras volvía a empezar. En mi familia, mis amistades y mis profesores reconozco distintas maneras de haber aprendido a confiar en mi mirada.
-
-Familia, amistades, profesores, compañeros y personas que me inspiran.
-
-## Así imagino
-
-Me gusta tener una estructura desde la que pueda perderme un poco. Investigo para entender qué sostiene una situación. Después dibujo, pruebo y vuelvo sobre las decisiones cuando aparece algo que no había visto.
-
-Diseñar comienza por comprender. Antes de intervenir un espacio me pregunto cómo se siente estar ahí, qué hace que alguien se quede y qué puede darle confianza para habitarlo a su manera.
-
-El detalle me permite ser precisa y la experimentación me ayuda a soltar esa precisión cuando deja de servir. Me interesa hacer cosas que puedan cambiar de sentido con el tiempo y seguir teniendo valor.
-
-## Gracias a ello imaginé
-
-Vuelvo a lo que imaginaba de niña y a la paciencia del puntillismo. De cerca puedo quedarme en un punto. Al alejarme, veo lo que ese punto hace junto a los demás. Ese movimiento entre el detalle y el conjunto sigue presente en mi manera de imaginar.
-
-## Lo que observo
-
-Observo cómo cambia una habitación con la luz, qué recuerda alguien de un lugar y qué objetos decide conservar. Muchas veces entiendo el valor de un detalle al volver a mirarlo.
-
-## Mi colorimetría
-
-| Color | Materia | Sensación | Intención |
-| --- | --- | --- | --- |
-| Negro humo | Carbón | Misterio | Detener la mirada |
-| Gris piedra | Piedra | Calma | Dar espacio |
-| Tierra | Arcilla | Cercanía | Volver al cuerpo |
-| Rosa empolvado | Yeso | Intimidad | Acercar |
-| Verde ceniza | Musgo | Refugio | Sostener |
-
-## El mundo humano
-
-Me intriga cómo aprendemos a mirarnos a través de los demás. Volver a mi historia me deja ver cuánto de lo que interpreto viene de lo que aprendí a atender. Esa pregunta también entra en mi trabajo cuando intento comprender cómo otra persona vive un espacio.
-
-## Referentes
-
-Casa Alférez, Casa Volta y Maroma. Sus lecturas están en [referentes.md](referentes.md).
-
-## Universidad Católica
-
-En mi formación fui encontrando un lugar para intereses que hasta entonces miraba por separado. El diseño me permitió reunir la atención al espacio, la curiosidad por la materia y las preguntas que me hago sobre cómo vivimos.
-
-Sigo aprendiendo a relacionar lo que observo con lo que hago. Me interesan los espacios donde la materia, la luz y la manera de recibir a alguien cambian la experiencia de estar ahí. Quiero seguir diseñando desde esa atención.
+## Club de bienestar · Parte 1 «Cómo nace» (textos de la web)
+Criterio: el centro es la investigación y el usuario (es un ramo de New Trends). Lo personal aparece solo como reconocimiento: el usuario tiene rasgos míos, pero el club es una comunidad.
+0. Apertura: «Club de bienestar». Un club privado para estar a solas, fuera de casa y sin dar explicaciones. · New Trends · Elisava · 2026
+1. El encargo: «Leer lo que está cambiando.» New Trends pide mirar el presente con atención: detectar señales, reconocer la tendencia que las une y proyectarla hasta volverla un lugar que se pueda habitar.
+2. Observar: «Mirar a otros.» Buscamos señales en la ciudad, en la prensa de diseño y en la hotelería. Gente que come sola en una barra y lo disfruta. Cápsulas para desconectarse veinte minutos. Rituales lentos en casa.
+3. La base: «Lo que sostiene la idea.» 21 señales · 5 referentes (de Eenmaal a Somadome) · 2 fuerzas (más personas viviendo solas y un relato nuevo sobre estar a solas) · 3 horizontes (2026, 2035, 2050; el club se ubica en 2035).
+4. La tendencia: «Estar a solas dejó de ser una carencia.» Soledad voluntaria: estar con uno mismo se elige, como higiene mental, como dominio del propio tiempo, como un lujo cotidiano.
+5. Para quién: «Personas que lo cargan todo.» Adultos con trabajo, familia o personas a su cargo, que necesitan una hora propia fuera de la casa y de la oficina… *No huyen de los demás: eligen cuándo encontrarse.* En la investigación lo llamamos Mindful Autonomist. Me reconozco en él, pero el club no es para una persona: es una comunidad que comparte el silencio.
+6. La visión: «Un lugar fuera de casa para estar a solas, sin tener que explicarlo.» Entiendo el club como un umbral: se cruza para dejar la ciudad afuera.

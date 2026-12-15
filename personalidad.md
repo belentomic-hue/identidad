@@ -1,15 +1,15 @@
-# PERSONALIDAD · Mi postura como diseñadora
+# Personalidad
 
-## Diseñar comienza por comprender
+## Cómo se siente
+Tierno, cuidado y tranquilo. Profesional sin ser frío. Mucho lenguaje visual, pero ordenado.
 
-Investigo antes de decidir qué necesita una situación. Me importa escuchar cómo las personas describen lo que viven y observar lo que hacen cuando ya nadie les pide que lo expliquen. A veces la primera pregunta cambia al mirar el contexto. Ese cambio también forma parte del trabajo de diseño.
+## Cómo habla
+- Cercano, en primera persona y corto.
+- Poético cuando evoca un proyecto; claro cuando da datos.
+- Sin frases hechas ni exageraciones.
 
-Me fijo en la luz, el color, la textura y la distancia entre las cosas. Quiero entender por qué una atmósfera invita a quedarse o despierta curiosidad. La estética me permite trabajar sobre esa experiencia. Una decisión de materia puede cambiar tanto el uso de un lugar como la manera en que se recuerda.
-
-Imaginar es para mí una forma de recorrer un espacio antes de construirlo. Puedo ensayar relaciones, mover el punto de vista y ver qué posibilidades aparecen. La curiosidad me lleva a preguntarme por el valor de lo cotidiano. La adaptación me permite revisar lo que doy por cierto cuando otra mirada le devuelve complejidad.
-
-Trabajo entre el rigor y la espontaneidad. Me gusta sostener una idea con investigación y afinar sus detalles. También necesito probar con las manos y dejar que una decisión inesperada reorganice el conjunto. Cuando me cuesta soltar una idea, la crítica me ayuda a mirar con más distancia y preguntarme qué merece seguir.
-
-La sensibilidad con la que leo un lugar incluye su historia y las huellas de quienes estuvieron allí. Me atraen la materia, la hospitalidad y las experiencias que permiten sentir pertenencia. También me interesa la incomodidad que hace mirar dos veces y abre una pregunta.
-
-Pienso la transformación como la posibilidad de que una idea siga teniendo valor cuando cambia su contexto. Quiero hacer cosas que admitan otras lecturas y otros usos con el paso del tiempo. **Observar, comprender, experimentar y transformar** nombran movimientos a los que vuelvo mientras diseño.
+## El avatar
+- Soy yo hecha de puntos negros sobre blanco: completa, como un personaje.
+- Tierna y esponjosa: cabeza grande, formas redondas, bordes de puntos difusos, mejillas y boca pequeña.
+- Se reconoce por el pelo corto (bob con partidura al medio), los lentes oscuros, la estatura y la ropa de las fotos: top negro transparente con la guata a la vista, cinturón ancho de tachas, falda blanca cargo y zapatos negros.
+- Aparece en la portada, en Sobre mí y en la historia de cómo pienso; en los proyectos casi no aparece.

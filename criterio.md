@@ -1,13 +1,24 @@
-# CRITERIO · Identidad Personal
+# Criterio
 
-## Voz y ritmo
+Reglas que se respetan siempre.
 
-Escribo en primera persona. Busco una voz íntima y precisa, con espacio para el asombro. La escritura puede sugerir una sensación y al mismo tiempo explicar qué estoy mirando o qué decisión me importa. Cada tarjeta se lee por sí sola y cada texto de transición aporta algo al recorrido que lo precede.
+## Forma de trabajo
+- Se avanza **por partes**: se hace una sección, la apruebo y recién ahí se sigue.
+- Lo que no está listo queda como espacio en blanco, nunca como relleno inventado.
 
-## Relación entre lo personal y lo profesional
+## Diseño
+- Fondo papel `#F6F3EE` y tinta `#111`. El avatar es de puntos negros sobre blanco.
+- Tipografías: **Italiana** para títulos y frases grandes; **DM Sans** para textos, menú y etiquetas.
+- Etiquetas pequeñas en mayúscula con espaciado (12 px).
+- Un protagonista por pantalla: el avatar, un render, un título o una frase. Nunca dos a la vez.
+- Muchos recursos visuales, pero cada uno en su lugar: los referentes que marean se dejan fuera.
 
-El archivo de infancia y la red de apoyo tienen lugar porque iluminan mi manera de trabajar. Mi postura se hace más clara cuando una palabra como «sensibilidad» se vincula con lo que percibo en la luz, la materia o las huellas de un lugar. Las fichas de obra se incorporarán a partir del material que ya tenga seleccionado para el portafolio.
+## Movimiento
+- Todo avanza con el scroll: si bajas rápido, pasa rápido; si subes, vuelve.
+- Movimientos suaves que frenan al llegar. Nada salta ni rebota.
+- Con «reducir movimiento» activado, todo aparece quieto.
 
-## Continuidad visual
-
-La composición editorial, el espacio en blanco y los tamaños de texto definidos forman parte del ritmo. La portada sostiene la entrada y las tarjetas concentran las facetas en fragmentos breves. El desarrollo más extenso vive en la documentación. La [estructura](estructura.md) registra el comportamiento de cada sección.
+## Contenido
+- Los textos de cada proyecto evocan, no describen: lo que se siente, no la ficha técnica.
+- Lo hecho con IA (renders, código) se dice; lo mío es la dirección, el contenido y las decisiones.
+- Nada privado en la versión pública: ni diario, ni gastos, ni datos de otras personas.

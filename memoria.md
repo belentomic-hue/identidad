@@ -1,13 +1,19 @@
-# MEMORIA · Identidad Personal
+# Memoria
 
-## Lo que ya encontré
+Decisiones tomadas. Consultar antes de volver a preguntar.
 
-Me reconozco en cuatro movimientos que se repiten al diseñar: observar, comprender, experimentar y transformar. Las seis facetas del portafolio permiten mirar esos movimientos desde mi historia. La curiosidad, la imaginación y la adaptación abren preguntas y perspectivas. La sensibilidad, la contradicción y la transformación explican cómo leo una atmósfera, cómo trabajo con tensiones y qué espero de una idea con el tiempo.
+## 15 de diciembre de 2026
+- Se trabaja por partes y con visto bueno. Primero la portada; después cada apartado.
+- Apartados: **Espacios** (Club de bienestar, Habitar el viento) · **Para otros** (Azul Studio × Gimaguas) · **Experiencia digital** (MIA, Orden mental, trabel, Tarot) · **Expresión** (shooting moda, shooting lentes) · **Sobre mí** · **Contacto**.
+- Avatar: puntos negros sobre fondo blanco, completo y tierno. No hace falta mucho detalle, solo que se me reconozca.
+- Avatar de la pre-entrega: versión hecha en código. Se reemplaza por una en Blender a partir de un video mío con buena luz.
+- Portada: de la cintura para arriba → cuerpo entero → camina hacia abajo y sale por el lado.
+- Renders: por ahora una versión básica y rápida, sin Lupa. Más adelante se prueba Lupa y se deja si queda bien.
+- El contenido actual de los proyectos es provisorio.
+- Contacto: belentomic@gmail.com · Instagram @belentomict · LinkedIn y CV por crear.
 
-## Decisiones del recorrido
-
-El video abre el archivo de infancia. La cronología pone en relación recuerdos y facetas. La red de apoyo reconoce lo que aprendí con otros. Los sueños y el puntillismo enlazan con la atención al detalle. La colorimetría y los tres referentes llevan esa mirada al espacio y la materia.
-
-## Material pendiente
-
-Queda incorporar el video y las imágenes del archivo, completar la formación que aún no tiene contenido visual y decidir qué proyectos del propio portafolio entrarán en el recorrido. Falta verificar en navegador cómo queda la edición de texto en móvil y escritorio.
+## Enlaces
+- Local: http://localhost:8080/portafolio/
+- Publicada en Claude (privada): https://claude.ai/artifact/7ZoXz479s1j81SEfE3k6HJ
+- Web pública (GitHub Pages): https://belentomic-hue.github.io/identidad/ · repositorio: https://github.com/belentomic-hue/identidad
+- La versión anterior (fase 1, portafolio desde el Figma «por 2») quedó en la carpeta fase-1/.

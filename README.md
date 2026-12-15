@@ -1,14 +1,33 @@
-# Identidad Personal · Belén Tomic
+# Portafolio · Belén Tomic
 
-Un portafolio sobre cómo llegué a mirar, pensar y diseñar de la manera en que lo hago. La infancia, los vínculos y la formación abren el recorrido. La observación del espacio, la materia, la luz y la hospitalidad le dan continuidad a esa historia.
+Portafolio web de diseño. Abre con mi avatar hecho de puntos, que me presenta y después se va caminando; luego vienen mis proyectos ordenados por apartados.
 
-## Abrir el portafolio
+> Estado: base para la pre-entrega del 15 de diciembre de 2026. Por ahora están hechos la **portada** y el **menú de apartados**. El resto se arma por partes, con visto bueno antes de avanzar.
 
-Abre [index.html](index.html) en un navegador. El archivo incluye sus estilos e interacciones. La portada busca `infancia.mp4` junto al HTML.
+## Cómo verla
 
-## Documentación
+- **En el computador:** con el editor encendido (`iniciar-editor.bat` en `identidad-web`), abre http://localhost:8080/portafolio/
+- **Desde Claude:** versión publicada como página privada (el enlace está en `memoria.md`).
 
-- [Contexto](context.md) y [personalidad](personalidad.md) desarrollan el origen del portafolio y mi postura de diseño.
-- [Narrativa](narrativa.md) reúne los textos del recorrido. [Estructura](estructura.md) describe cómo se recorren.
-- [Criterio](criterio.md) reúne las decisiones editoriales y visuales. [Referentes](referentes.md) recoge mi lectura de los espacios que ya aparecen en la web.
-- [Memoria](memoria.md) y [registro](log.md) guardan decisiones, cambios y pendientes.
+## Archivos
+
+| Archivo | Qué contiene |
+| --- | --- |
+| `README.md` | Este resumen: qué es, cómo verla y dónde está cada cosa |
+| `context.md` | Para qué es el portafolio, para quién y en qué momento está |
+| `criterio.md` | Reglas de diseño que se respetan siempre |
+| `estructura.md` | Mapa del sitio: apartados, proyectos y cómo se recorre cada uno |
+| `narrativa.md` | Los textos: la presentación de la portada y la línea de cada proyecto |
+| `personalidad.md` | Cómo se siente y cómo habla el sitio; cómo es el avatar |
+| `referentes.md` | Qué se toma de cada referente y qué se deja fuera |
+| `memoria.md` | Decisiones tomadas, para no volver a preguntarlas |
+| `log.md` | Bitácora de cambios, con fecha |
+| `index.html` | La estructura de la página |
+| `style.css` | Colores, tipografías, tamaños y versión para celular |
+| `script.js` | Lo que se mueve con el scroll: textos de la portada y recorrido del avatar |
+| `menu.js` | Panel de cada apartado: lista de proyectos con su foto o video |
+| `img/` | Fotos de los proyectos para el menú |
+| `avatar.js` | El avatar: personaje 3D dibujado solo con puntos negros sobre blanco |
+| `three.min.js` | Librería three.js r170 (MIT) para el avatar; funciona sin internet |
+
+El material de los proyectos (renders, PDF, fotos) está en la carpeta `portafolio` del escritorio.
