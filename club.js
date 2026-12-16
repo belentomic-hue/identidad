@@ -20,6 +20,7 @@
     return { el, z: +el.dataset.z, c: el.dataset.c, a: +el.dataset.desde, b: +el.dataset.hasta, e: +(el.dataset.e || 1) };
   });
   const cap = nt.querySelector('.nt-cap span');
+  const capCaja = nt.querySelector('.nt-cap');
   const pasos = [...nt.querySelectorAll('.nt-paso')];
   const barra = nt.querySelector('.nt-progreso i');
   const etiquetaParte = nt.querySelector('.nt-progreso span');
@@ -34,27 +35,27 @@
   /* Marcos del video en cada paso, en fracciones de la pantalla.
      La forma no cambia nunca: siempre las cuatro esquinas redondeadas con el mismo radio.
      Al bajar solo cambian el tamaño y el lugar. "lleno" = casi toda la pantalla, con un margen. */
-  // El tamaño cuenta la arquitectura: compresión y apertura.
+  // La forma es siempre casi cuadrada; el tamaño cuenta la arquitectura (compresión y apertura).
   const ESCRITORIO = [
-    { x: .5, y: .1, w: .43, h: .82 },       // 0 apertura: la fachada vista desde la vereda
-    { x: .54, y: .13, w: .39, h: .76 },     // 1 el encargo
-    { x: .5, y: .09, w: .46, h: .84 },      // 2 observar: mirar en grande
+    { x: .5, y: .1, w: .45, h: .8 },        // 0 apertura: la fachada vista desde la vereda
+    { x: .53, y: .13, w: .42, h: .74 },     // 1 el encargo
+    { x: .49, y: .09, w: .48, h: .82 },     // 2 observar: mirar en grande
     { x: .58, y: .42, w: .38, h: .5 },      // 3 la base: los datos mandan, la imagen se corre
     { lleno: true },                        // 4 la tendencia envuelve
-    { x: .53, y: .1, w: .43, h: .8 },       // 5 para quién
+    { x: .52, y: .11, w: .45, h: .78 },     // 5 para quién
     { lleno: true },                        // 6 la visión: la cámara llega a la puerta
     { lleno: true },                        // 7 llegar: se cruzó el umbral
-    { x: .6, y: .2, w: .33, h: .6 },        // 8 prepararse: una pausa, más chico
-    { x: .04, y: .5, w: .92, h: .4 },       // 9 habitar: franja ancha y baja, como el pasillo
-    { x: .6, y: .06, w: .24, h: .88 },      // 10 la pieza: vertical y angosta, lo íntimo
-    { x: .48, y: .08, w: .48, h: .84 },     // 11 comer: grande, el centro que abre
+    { x: .6, y: .22, w: .32, h: .56 },      // 8 prepararse: una pausa, más chico
+    { x: .5, y: .1, w: .46, h: .8 },        // 9 habitar: se abre el pasillo
+    { x: .62, y: .26, w: .28, h: .5 },      // 10 la pieza: la más chica, lo íntimo
+    { x: .47, y: .07, w: .5, h: .86 },      // 11 comer: la más grande, el centro que abre
     { lleno: true },                        // 12 encontrarse: la apertura máxima
     { lleno: true }                         // 13 cierre
   ];
   const CELULAR = [
     { x: .05, y: .5, w: .9, h: .45 }, { x: .1, y: .58, w: .8, h: .37 }, { x: .06, y: .66, w: .88, h: .3 }, { x: .38, y: .74, w: .58, h: .21 },
-    { lleno: true }, { x: .3, y: .8, w: .64, h: .16 }, { lleno: true }, { lleno: true },
-    { x: .2, y: .66, w: .6, h: .3 }, { x: .03, y: .64, w: .94, h: .28 }, { x: .32, y: .67, w: .36, h: .3 }, { x: .04, y: .6, w: .92, h: .36 },
+    { lleno: true }, { x: .5, y: .76, w: .44, h: .2 }, { lleno: true }, { lleno: true },
+    { x: .2, y: .66, w: .6, h: .3 }, { x: .1, y: .62, w: .8, h: .34 }, { x: .3, y: .74, w: .4, h: .19 }, { x: .04, y: .6, w: .92, h: .36 },
     { lleno: true }, { lleno: true }
   ];
   const radio = () => innerWidth <= 768 ? 24 : 40;
@@ -243,6 +244,7 @@
       ventana.style.transform = `translate3d(${x}px,${y}px,0)`;
       ventana.style.width = w + 'px'; ventana.style.height = h + 'px';
       ventana.style.borderRadius = Math.min(radio(), w / 2, h / 2) + 'px';
+      capCaja.style.opacity = w < 230 ? 0 : '';   // en ventanas muy chicas el rótulo no cabe
       // la avatar suelta sus puntos al ir saliendo; la info aparece cuando terminan de caer
       if (llega > .18 && estado === 'antes' && fS < .02) soltar(now);
       if (llega < .08 && estado !== 'antes') volver();

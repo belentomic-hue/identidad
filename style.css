@@ -187,7 +187,7 @@ html.sin-scroll{overflow:hidden}
 .nt-velo{position:absolute;inset:0;z-index:1999;pointer-events:none;background:linear-gradient(180deg,rgba(27,20,17,.35) 0%,rgba(27,20,17,0) 26%,rgba(27,20,17,0) 55%,rgba(27,20,17,.55) 100%)}
 .nt-ventana::after{content:"";position:absolute;inset:0;z-index:2000;pointer-events:none;background:radial-gradient(120% 90% at 30% 60%,rgba(27,20,17,.62),rgba(27,20,17,.28));opacity:0;transition:opacity .9s ease}
 .nt.oscuro .nt-ventana::after{opacity:1}
-.nt-cap{position:absolute;z-index:2001;right:24px;bottom:20px;display:flex;align-items:center;gap:9px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:rgba(241,235,226,.85);white-space:nowrap}
+.nt-cap{transition:opacity .4s;position:absolute;z-index:2001;right:24px;bottom:20px;display:flex;align-items:center;gap:9px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:rgba(241,235,226,.85);white-space:nowrap}
 .nt-cap i{width:6px;height:6px;border-radius:50%;background:#c0392b;box-shadow:0 0 0 3px rgba(192,57,43,.25);animation:grabando 1.6s ease-in-out infinite}
 @keyframes grabando{50%{opacity:.35}}
 .nt-lluvia{position:fixed;inset:0;width:100vw;height:100vh;z-index:6;pointer-events:none}
