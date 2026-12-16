@@ -17,11 +17,12 @@
   const fotos = [...nt.querySelectorAll('.nt-fotos img')].map(el => {
     const [fx, fy] = el.dataset.f.split(' ').map(Number);
     el.style.transformOrigin = `${fx}% ${fy}%`;
-    return { el, z: +el.dataset.z, c: el.dataset.c };
+    return { el, z: +el.dataset.z, c: el.dataset.c, a: +el.dataset.desde, b: +el.dataset.hasta, e: +(el.dataset.e || 1) };
   });
   const cap = nt.querySelector('.nt-cap span');
   const pasos = [...nt.querySelectorAll('.nt-paso')];
   const barra = nt.querySelector('.nt-progreso i');
+  const etiquetaParte = nt.querySelector('.nt-progreso span');
   const menu = document.querySelector('.menu');
 
   // las señales caen un poco desordenadas y se acomodan
@@ -33,23 +34,28 @@
   /* Marcos del video en cada paso, en fracciones de la pantalla.
      La forma no cambia nunca: siempre las cuatro esquinas redondeadas con el mismo radio.
      Al bajar solo cambian el tamaño y el lugar. "lleno" = casi toda la pantalla, con un margen. */
+  // El tamaño cuenta la arquitectura: compresión y apertura.
   const ESCRITORIO = [
-    { x: .5, y: .1, w: .43, h: .82 },       // 0 apertura
+    { x: .5, y: .1, w: .43, h: .82 },       // 0 apertura: la fachada vista desde la vereda
     { x: .54, y: .13, w: .39, h: .76 },     // 1 el encargo
-    { x: .5, y: .09, w: .46, h: .84 },      // 2 observar: el más grande
-    { x: .58, y: .42, w: .38, h: .5 },      // 3 la base: abajo a la derecha
-    { lleno: true },                        // 4 la tendencia
-    { x: .53, y: .1, w: .43, h: .8 },       // 5 para quién: vuelve a ser ventana
-    { lleno: true }                         // 6 la visión
+    { x: .5, y: .09, w: .46, h: .84 },      // 2 observar: mirar en grande
+    { x: .58, y: .42, w: .38, h: .5 },      // 3 la base: los datos mandan, la imagen se corre
+    { lleno: true },                        // 4 la tendencia envuelve
+    { x: .53, y: .1, w: .43, h: .8 },       // 5 para quién
+    { lleno: true },                        // 6 la visión: la cámara llega a la puerta
+    { lleno: true },                        // 7 llegar: se cruzó el umbral
+    { x: .6, y: .2, w: .33, h: .6 },        // 8 prepararse: una pausa, más chico
+    { x: .04, y: .5, w: .92, h: .4 },       // 9 habitar: franja ancha y baja, como el pasillo
+    { x: .6, y: .06, w: .24, h: .88 },      // 10 la pieza: vertical y angosta, lo íntimo
+    { x: .48, y: .08, w: .48, h: .84 },     // 11 comer: grande, el centro que abre
+    { lleno: true },                        // 12 encontrarse: la apertura máxima
+    { lleno: true }                         // 13 cierre
   ];
   const CELULAR = [
-    { x: .05, y: .5, w: .9, h: .45 },
-    { x: .1, y: .58, w: .8, h: .37 },
-    { x: .06, y: .66, w: .88, h: .3 },
-    { x: .38, y: .74, w: .58, h: .21 },
-    { lleno: true },
-    { x: .3, y: .8, w: .64, h: .16 },
-    { lleno: true }
+    { x: .05, y: .5, w: .9, h: .45 }, { x: .1, y: .58, w: .8, h: .37 }, { x: .06, y: .66, w: .88, h: .3 }, { x: .38, y: .74, w: .58, h: .21 },
+    { lleno: true }, { x: .3, y: .8, w: .64, h: .16 }, { lleno: true }, { lleno: true },
+    { x: .2, y: .66, w: .6, h: .3 }, { x: .03, y: .64, w: .94, h: .28 }, { x: .32, y: .67, w: .36, h: .3 }, { x: .04, y: .6, w: .92, h: .36 },
+    { lleno: true }, { lleno: true }
   ];
   const radio = () => innerWidth <= 768 ? 24 : 40;
   const margen = () => innerWidth <= 768 ? 10 : 16;
@@ -58,28 +64,32 @@
     return { x: F.x * vw, y: F.y * vh, w: F.w * vw, h: F.h * vh };
   }
 
-  /* ---------- El video ---------- */
-  const TOMA = 4.8, FUNDE = 1.4, TOTAL = fotos.length * TOMA;
-  let reloj = 0, capActual = '';
-  function video(dt) {
-    reloj += dt;
-    let nueva = null, edadNueva = 1e9;
+  /* ---------- El video ----------
+     Una sola toma que recorre el lugar en orden, conducida por el scroll (s = paso).
+     En la Parte 1 solo se ve la fachada y la cámara se acerca a la puerta; en la visión
+     llega a ella y cruza: empieza el recorrido por dentro. Cada imagen tiene su tramo
+     (data-desde / data-hasta): mientras dura, la cámara avanza hacia su punto de interés;
+     la siguiente entra fundiéndose encima, con la cámara todavía en movimiento.
+     Un vaivén leve y continuo la mantiene viva aunque no se esté bajando. */
+  let capActual = '';
+  function video(s, t) {
+    let top = null;
     fotos.forEach((f, i) => {
-      const edad = (((reloj - i * TOMA) % TOTAL) + TOTAL) % TOTAL;   // segundos desde que empezó esta toma
-      const vida = TOMA + FUNDE;
-      if (edad > vida) { if (f.on) { f.el.style.opacity = 0; f.on = false; } return; }
+      const fin = f.b + .3;
+      if (s < f.a - .02 || s > fin) { if (f.on) { f.el.style.opacity = 0; f.on = false; } return; }
       f.on = true;
-      const op = reduce ? (edad < FUNDE ? edad / FUNDE : 1) : ss(0, FUNDE, edad);
-      const u = edad / vida;
-      // la cámara avanza hacia el punto de interés; un leve vaivén de cámara en mano
-      const s = reduce ? 1.02 : 1.03 + f.z * io(u);
-      const bx = reduce ? 0 : Math.sin(reloj * .6 + i) * 4, by = reduce ? 0 : Math.cos(reloj * .45 + i) * 3;
+      const op = i === 0 ? 1 : ss(f.a, f.a + .22, s);
+      const u = clamp((s - f.a) / (f.b - f.a + .3));
+      const avance = f.z >= 0 ? f.z * (i === 0 ? Math.pow(u, 2.4) : u) : -f.z * (1 - u);
+      const respira = reduce ? 0 : .012 * Math.sin(t * .35 + i * 1.7);
+      const esc = 1.03 + avance + respira;
+      const bx = reduce ? 0 : Math.sin(t * .5 + i) * 3, by = reduce ? 0 : Math.cos(t * .4 + i) * 2.5;
       f.el.style.opacity = op;
-      f.el.style.zIndex = 1000 - Math.round(edad * 100);
-      f.el.style.transform = `translate3d(${bx}px,${by}px,0) scale(${s})`;
-      if (op > .5 && edad < edadNueva) { edadNueva = edad; nueva = f; }
+      f.el.style.zIndex = 10 + i;
+      f.el.style.transform = `translate3d(${bx}px,${by}px,0) scale(${esc})`;
+      if (op > .5) top = f;
     });
-    if (nueva && nueva.c !== capActual) { capActual = nueva.c; cap.textContent = capActual; }
+    if (top && top.c !== capActual) { capActual = top.c; cap.textContent = capActual; }
   }
 
   /* ---------- La lluvia de puntos ----------
@@ -251,8 +261,10 @@
       const oscuro = w > vw * .85 && h > vh * .85;
       nt.classList.toggle('oscuro', oscuro);
       if (menu) menu.classList.toggle('sobre-imagen', oscuro && r.top <= 0);
-      if (barra) barra.style.transform = `scaleX(${fS})`;
-      video(dt);
+      const parte2 = s > 6.5;
+      if (etiquetaParte && etiquetaParte.dataset.p !== String(parte2)) { etiquetaParte.dataset.p = String(parte2); etiquetaParte.textContent = parte2 ? 'Parte 2 · Entrar al club' : 'Parte 1 · Cómo nace'; }
+      if (barra) barra.style.transform = `scaleX(${parte2 ? clamp((s - 6.5) / 6.5) : clamp(s / 6.5)})`;
+      video(s, now / 1000);
     } else if (menu && nt.classList.contains('oscuro')) {
       nt.classList.remove('oscuro'); menu.classList.remove('sobre-imagen');
     }

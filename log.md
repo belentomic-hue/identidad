@@ -37,6 +37,8 @@
 
 - Club · Parte 1 reescrita (7 pasos): el centro vuelve a ser la investigación y el usuario, como pide New Trends. Se quita «Desde mí»; entran «El encargo» (leer lo que está cambiando) y «Para quién» (adultos que lo cargan todo; Mindful Autonomist; «No huyen de los demás: eligen cuándo encontrarse»; me reconozco en él, pero el club es una comunidad). Datos más precisos (Eenmaal a Somadome, el club en 2035). Visión: «Entiendo el club como un umbral».
 
+- Club · Parte 2 «Entrar al club» (pasos 7 a 13) y nuevo video. El video ya no da vueltas en bucle: es una sola toma conducida por el scroll que recorre el lugar en orden. En la Parte 1 solo se ve la fachada y la cámara se acerca a la puerta burdeo; en la visión llega y cruza. En la Parte 2: recepción, espera, pasillo, pieza, cocina y patio, cada imagen con su tramo (data-desde / data-hasta) y la siguiente fundiéndose encima con la cámara en movimiento; un vaivén leve la mantiene viva. Los tamaños cuentan la arquitectura (compresión y apertura): llegar a pantalla completa, prepararse en ventana mediana, el pasillo en franja ancha y baja, la pieza vertical y angosta, la cocina grande, el patio a pantalla completa y cierre «El tiempo vuelve a ser tuyo.». Cada paso lleva su dato (m², 14 piezas). La barra de abajo dice en qué parte vas.
+
 ## Siguiente
 - Visto bueno del menú.
 - Apartado Espacios: Club de bienestar (New Trends) con recorrido por los renders.

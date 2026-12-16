@@ -37,3 +37,14 @@ Criterio: el centro es la investigación y el usuario (es un ramo de New Trends)
 4. La tendencia: «Estar a solas dejó de ser una carencia.» Soledad voluntaria: estar con uno mismo se elige, como higiene mental, como dominio del propio tiempo, como un lujo cotidiano.
 5. Para quién: «Personas que lo cargan todo.» Adultos con trabajo, familia o personas a su cargo, que necesitan una hora propia fuera de la casa y de la oficina… *No huyen de los demás: eligen cuándo encontrarse.* En la investigación lo llamamos Mindful Autonomist. Me reconozco en él, pero el club no es para una persona: es una comunidad que comparte el silencio.
 6. La visión: «Un lugar fuera de casa para estar a solas, sin tener que explicarlo.» Entiendo el club como un umbral: se cruza para dejar la ciudad afuera.
+
+
+## Club de bienestar · Parte 2 «Entrar al club» (textos de la web)
+Criterio: la cámara recorre el edificio en orden; el tamaño del video cuenta la arquitectura (compresión y apertura).
+7. Llegar (pantalla completa): «Adentro, la ciudad se apaga.» Una puerta burdeo a la altura de la calle, sin escalones que subir. La recepción recibe en penumbra ámbar, con un mesón de cerámica burdeo. · Recepción 81 m²
+8. Prepararse (ventana mediana): «Dejar lo de afuera.» A cada lado de la recepción, un camarín con lockers, duchas y lavamanos. Es el primer ritual: el teléfono se guarda, el ritmo baja. · Camarines A y B, 19 m² cada uno
+9. Habitar (franja ancha y baja): «La cocina brilla como una linterna.» Dos pasillos bordean la cocina vidriada y llevan a las piezas. Ya hay calma y aroma.
+10. La pieza (vertical y angosta): «Una pieza propia, por una hora.» Mitad blanda, mitad firme… *Recuerda cómo la dejaste. Nunca pregunta cómo te sientes.* · 14 piezas, tres tamaños, se reservan por hora
+11. Comer (grande): «En el centro, la cocina.» Ocupa todo el núcleo del edificio y cocina snacks, postres y platos de autor. Comer a solas, sin incomodidad. · 55,6 m²
+12. Encontrarse (pantalla completa): «Bajo el vidrio, un olivo.» Patio de doble altura con barra en arco y mesas largas. Se puede pausar la reserva para un café, o sentarse entre otros sin tener que hablar. · 86 m²
+13. Cierre: «El tiempo vuelve a ser tuyo.» De la calle al silencio del segundo piso, cada miembro decide hasta dónde entra.
