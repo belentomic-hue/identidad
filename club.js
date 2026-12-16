@@ -1,95 +1,17 @@
-/* Espacios · 01 Club de bienestar · Parte 1: Cómo nace
-   Dos relojes:
-   - El "video": corre solo con el tiempo. Una cámara que avanza por los renders
-     (se acerca a un punto de cada imagen y se funde con la siguiente), en bucle.
-   - La historia: avanza con el scroll. Cada paso cambia el texto y el tamaño del
-     video: ventana en arco, ventana más grande, esquina chica o pantalla completa. */
+/* Espacios · 01 Club de bienestar — su entrada propia.
+   El recorrido (ventana, imágenes, pasos) lo mueve proyecto.js, igual que en los demás proyectos.
+   Aquí solo vive lo que es del club:
+   - la avatar se deshace en puntos que vuelan a «Sobre mí» y recién ahí aparece el proyecto;
+   - desde el menú, la foto del panel vuela y se vuelve la primera ventana. */
 (() => {
-  const nt = document.querySelector('.nt');
-  if (!nt) return;
+  const nt = document.getElementById('club');
+  const RC = window.Recorridos && window.Recorridos.porId.club;
+  if (!nt || !RC) return;
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
   const ss = (a, b, v) => { const t = clamp((v - a) / (b - a)); return t * t * (3 - 2 * t); };
-  const mix = (a, b, t) => a + (b - a) * t;
   const io = t => t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
-
-  const ventana = nt.querySelector('.nt-ventana');
-  const fotos = [...nt.querySelectorAll('.nt-fotos img')].map(el => {
-    const [fx, fy] = el.dataset.f.split(' ').map(Number);
-    el.style.transformOrigin = `${fx}% ${fy}%`;
-    return { el, z: +el.dataset.z, c: el.dataset.c, a: +el.dataset.desde, b: +el.dataset.hasta, contener: el.classList.contains('contener') };
-  });
-  const cap = nt.querySelector('.nt-cap span');
-  const capCaja = nt.querySelector('.nt-cap');
-  const pasos = [...nt.querySelectorAll('.nt-paso')];
-  const barra = nt.querySelector('.nt-progreso i');
-  const etiquetaParte = nt.querySelector('.nt-progreso span');
-  const menu = document.querySelector('.menu');
-
-  // las señales caen un poco desordenadas y se acomodan
-  nt.querySelectorAll('.nt-senales li').forEach((li, i) => {
-    li.style.setProperty('--g', ((i * 37) % 9 - 4) + 'deg');
-    li.style.transitionDelay = (.35 + i * .07) + 's';
-  });
-
-  /* Marcos del video en cada paso, en fracciones de la pantalla.
-     La forma no cambia nunca: siempre las cuatro esquinas redondeadas con el mismo radio.
-     Al bajar solo cambian el tamaño y el lugar. "lleno" = casi toda la pantalla, con un margen. */
-  // La forma es siempre casi cuadrada; el tamaño acompaña lo que se cuenta.
-  const ESCRITORIO = [
-    { x: .5, y: .1, w: .45, h: .8 },        // 0 apertura
-    { x: .55, y: .1, w: .4, h: .8 },        // 1 investigar: páginas de las señales
-    { lleno: true },                        // 2 identificar
-    { x: .57, y: .15, w: .38, h: .7 },      // 3 traducir: el modelo
-    { x: .58, y: .08, w: .37, h: .84 },     // 4 decisiones: las plantas
-    { lleno: true },                        // 5 recorrer
-    { x: .57, y: .13, w: .39, h: .74 },     // 6 la pieza y el objeto
-    { lleno: true }                         // 7 resultado: el video
-  ];
-  const CELULAR = [
-    { x: .05, y: .5, w: .9, h: .45 }, { x: .12, y: .6, w: .76, h: .36 }, { lleno: true }, { x: .14, y: .66, w: .72, h: .3 },
-    { x: .2, y: .7, w: .6, h: .27 }, { lleno: true }, { x: .1, y: .62, w: .8, h: .34 }, { lleno: true }
-  ];
-  const PESOS = [1, 1.2, 1, 1, 1.3, 1.6, 1.2, 1.3];
-  const ACUM = PESOS.reduce((a, p) => (a.push(a[a.length - 1] + p), a), [0]), TOTAL_P = ACUM[ACUM.length - 1];
-  function pasoDe(f) {
-    const u = f * TOTAL_P; let k = 0; while (k < PESOS.length - 1 && u > ACUM[k + 1]) k++;
-    return clamp(k - .5 + (u - ACUM[k]) / PESOS[k], 0, PESOS.length - 1);
-  }
   const radio = () => innerWidth <= 768 ? 24 : 40;
-  const margen = () => innerWidth <= 768 ? 10 : 16;
-  function enPx(F, vw, vh) {
-    if (F.lleno) { const m = margen(); return { x: m, y: m, w: vw - 2 * m, h: vh - 2 * m }; }
-    return { x: F.x * vw, y: F.y * vh, w: F.w * vw, h: F.h * vh };
-  }
-
-  /* ---------- El video ----------
-     Una sola toma que recorre el lugar en orden, conducida por el scroll (s = paso).
-     En la Parte 1 solo se ve la fachada y la cámara se acerca a la puerta; en la visión
-     llega a ella y cruza: empieza el recorrido por dentro. Cada imagen tiene su tramo
-     (data-desde / data-hasta): mientras dura, la cámara avanza hacia su punto de interés;
-     la siguiente entra fundiéndose encima, con la cámara todavía en movimiento.
-     Un vaivén leve y continuo la mantiene viva aunque no se esté bajando. */
-  let capActual = '';
-  function video(s, t) {
-    let top = null;
-    fotos.forEach((f, i) => {
-      const fin = f.b + .3;
-      if (s < f.a - .02 || s > fin) { if (f.on) { f.el.style.opacity = 0; f.on = false; } return; }
-      f.on = true;
-      const op = i === 0 ? 1 : ss(f.a, f.a + .22, s);
-      const u = clamp((s - f.a) / (f.b - f.a + .3));
-      const avance = f.z >= 0 ? f.z * u : -f.z * (1 - u);
-      const respira = reduce ? 0 : .012 * Math.sin(t * .35 + i * 1.7);
-      const esc = (f.contener ? 1 : 1.03) + avance + respira;
-      const bx = reduce ? 0 : Math.sin(t * .5 + i) * 3, by = reduce ? 0 : Math.cos(t * .4 + i) * 2.5;
-      f.el.style.opacity = op;
-      f.el.style.zIndex = 10 + i;
-      f.el.style.transform = `translate3d(${bx}px,${by}px,0) scale(${esc})`;
-      if (op > .5) top = f;
-    });
-    if (top && top.c !== capActual) { capActual = top.c; cap.textContent = capActual; }
-  }
 
   /* ---------- La lluvia de puntos ----------
      Cuando la avatar va saliendo, se leen sus puntos tal como se ven en pantalla y
@@ -189,14 +111,14 @@
   /* ---------- Desde el menú: la foto del panel vuela y se vuelve el arco ---------- */
   let enVuelo = false;
   function marcoPaso0() {
-    const M = innerWidth <= 768 ? CELULAR : ESCRITORIO, F = enPx(M[0], innerWidth, innerHeight);
+    const F = window.Recorridos.caja(RC, 0);
     return { ...F, rad: Math.min(radio(), F.w / 2, F.h / 2) };
   }
   window.Club = {
     volar(desde, src) {   // desde: rect de la foto en el panel
       const top = nt.getBoundingClientRect().top + scrollY;
       scrollTo({ top, behavior: 'instant' });
-      fS = 0; estado = 'listo'; tListo = performance.now() - 5000;
+      window.Recorridos.reiniciar(RC); estado = 'listo'; tListo = performance.now() - 5000;
       if (A) A.suelta = true;
       const B = marcoPaso0();
       if (reduce || !desde || !desde.width) return;
@@ -216,57 +138,17 @@
     }
   };
 
-  /* ---------- La historia ---------- */
-  let fS = null, pasoActual = -1, prev = performance.now();
-  function contar(dl) {
-    dl.querySelectorAll('dt').forEach(dt => {
-      const n = +dt.dataset.n, t0 = performance.now();
-      if (reduce) { dt.textContent = n; return; }
-      const paso = now => { const k = clamp((now - t0) / 900); dt.textContent = Math.round(n * (1 - Math.pow(1 - k, 3))); if (k < 1) requestAnimationFrame(paso); };
-      requestAnimationFrame(paso);
-    });
-  }
-  function frame(now) {
-    const dt = Math.min(.05, (now - prev) / 1000); prev = now;
-    const r = nt.getBoundingClientRect(), vh = innerHeight, vw = innerWidth;
-    const visible = r.bottom > 0 && r.top < vh;
-    if (visible) {
-      const llega = reduce ? 1 : clamp(1 - r.top / vh);   // 0 cuando la sección asoma, 1 cuando queda fija
-      const fReal = clamp(-r.top / Math.max(1, r.height - vh));
-      if (fS === null) fS = fReal;
-      fS += (fReal - fS) * (reduce ? 1 : 1 - Math.exp(-dt * 6));   // con inercia, como la portada
-      const M = vw <= 768 ? CELULAR : ESCRITORIO, N = M.length;
-      const s = pasoDe(fS), k = Math.min(N - 2, Math.floor(s)), e = io(ss(.2, .8, s - k));
-      const A = enPx(M[k], vw, vh), B = enPx(M[k + 1], vw, vh);
-      const x = mix(A.x, B.x, e), y = mix(A.y, B.y, e), w = mix(A.w, B.w, e), h = mix(A.h, B.h, e);
-      ventana.style.transform = `translate3d(${x}px,${y}px,0)`;
-      ventana.style.width = w + 'px'; ventana.style.height = h + 'px';
-      ventana.style.borderRadius = Math.min(radio(), w / 2, h / 2) + 'px';
-      capCaja.style.opacity = w < 230 ? 0 : '';   // en ventanas muy chicas el rótulo no cabe
-      // la avatar suelta sus puntos al ir saliendo; la info aparece cuando terminan de caer
-      if (llega > .18 && estado === 'antes' && fS < .02) soltar(now);
-      if (llega < .08 && estado !== 'antes') volver();
-      if (llega >= .999 && estado === 'antes') { estado = 'listo'; tListo = now - 5000; }
-      const ve = estado === 'antes' ? 0 : ss(0, 900, now - tListo);
-      ventana.style.opacity = enVuelo ? 0 : (fS > .02 ? '' : ve);
-      if (pasos[0]) pasos[0].style.opacity = fS > .02 ? '' : (estado === 'antes' ? 0 : ss(150, 1000, now - tListo));
-      llover(now);
-      // el paso que se lee: el más cercano
-      const p = Math.round(s);
-      if (p !== pasoActual) {
-        pasoActual = p;
-        pasos.forEach((el, i) => el.classList.toggle('ver', i === p));
-        const dl = pasos[p] && pasos[p].querySelector('.nt-datos'); if (dl) contar(dl);
-      }
-      const oscuro = w > vw * .85 && h > vh * .85;
-      nt.classList.toggle('oscuro', oscuro);
-      if (menu) menu.classList.toggle('sobre-imagen', oscuro && r.top <= 0);
-      if (barra) barra.style.transform = `scaleX(${fS})`;
-      video(s, now / 1000);
-    } else if (menu && nt.classList.contains('oscuro')) {
-      nt.classList.remove('oscuro'); menu.classList.remove('sobre-imagen');
-    }
-    requestAnimationFrame(frame);
-  }
-  requestAnimationFrame(frame);
+  /* ---------- Lo que el motor le pregunta al club en cada cuadro ---------- */
+  RC.antes = (R, { r, vh, now }) => {
+    const llega = reduce ? 1 : clamp(1 - r.top / vh);   // 0 cuando la sección asoma, 1 cuando queda fija
+    if (llega > .18 && estado === 'antes' && R.fS < .02) soltar(now);
+    if (llega < .08 && estado !== 'antes') volver();
+    if (llega >= .999 && estado === 'antes') { estado = 'listo'; tListo = now - 5000; }
+    const ve = estado === 'antes' ? 0 : ss(0, 900, now - tListo);
+    return {
+      ventana: enVuelo ? 0 : (R.fS > .02 ? '' : ve),
+      paso0: R.fS > .02 ? '' : (estado === 'antes' ? 0 : ss(150, 1000, now - tListo))
+    };
+  };
+  (function lluviaCuadro(now) { llover(now); requestAnimationFrame(lluviaCuadro); })(performance.now());
 })();

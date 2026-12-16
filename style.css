@@ -181,10 +181,10 @@ html.sin-scroll{overflow:hidden}
    crema #f1ebe2 sobre penumbra #1b1411 y acento burdeo #7a2232. */
 .nt{position:relative;height:1080vh;margin-top:-100vh}   /* se monta sobre el final de la portada: uno sale del otro */
 .nt-pin{position:sticky;top:0;height:100vh;overflow:hidden}
-.nt-ventana{position:absolute;left:0;top:0;width:100px;height:100px;overflow:hidden;border-radius:40px;background:#1b1411;will-change:transform,width,height;z-index:1;transform-origin:0 0;box-shadow:0 30px 60px -30px rgba(27,20,17,.35);isolation:isolate}
+.nt-ventana{position:absolute;left:0;top:0;width:100px;height:100px;overflow:hidden;border-radius:40px;background:#1b1411;will-change:transform,width,height;z-index:1;transform-origin:0 0;box-shadow:0 44px 90px -48px rgba(27,20,17,.42),0 1px 3px rgba(27,20,17,.05);isolation:isolate;transition:background-color .6s}
 .nt-fotos{position:absolute;inset:0}
-.nt-fotos img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;will-change:transform,opacity;backface-visibility:hidden}
-.nt-velo{position:absolute;inset:0;z-index:1999;pointer-events:none;background:linear-gradient(180deg,rgba(27,20,17,.35) 0%,rgba(27,20,17,0) 26%,rgba(27,20,17,0) 55%,rgba(27,20,17,.55) 100%)}
+.nt-fotos img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;visibility:hidden;will-change:transform,clip-path;backface-visibility:hidden}
+.nt-velo{position:absolute;inset:0;z-index:1999;pointer-events:none;transition:opacity .6s;background:linear-gradient(180deg,rgba(27,20,17,.35) 0%,rgba(27,20,17,0) 26%,rgba(27,20,17,0) 55%,rgba(27,20,17,.55) 100%)}
 .nt-ventana::after{content:"";position:absolute;inset:0;z-index:2000;pointer-events:none;background:radial-gradient(120% 90% at 30% 60%,rgba(27,20,17,.62),rgba(27,20,17,.28));opacity:0;transition:opacity .9s ease}
 .nt.oscuro .nt-ventana::after{opacity:1}
 .nt-cap{transition:opacity .4s;position:absolute;z-index:2001;right:24px;bottom:20px;display:flex;align-items:center;gap:9px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:rgba(241,235,226,.85);white-space:nowrap}
@@ -192,8 +192,8 @@ html.sin-scroll{overflow:hidden}
 @keyframes grabando{50%{opacity:.35}}
 .nt-lluvia{position:fixed;inset:0;width:100vw;height:100vh;z-index:6;pointer-events:none}
 .nt-vuelo{position:fixed;left:0;top:0;z-index:50;overflow:hidden;pointer-events:none;background:#1b1411 center/cover no-repeat;will-change:transform,width,height,border-radius}
-.nt-paso{position:absolute;left:var(--m);top:50%;width:min(43vw,640px);transform:translateY(-44%);opacity:0;visibility:hidden;z-index:3;transition:opacity .8s var(--cout),transform .8s var(--cout),visibility 0s .8s}
-.nt-paso.ver{opacity:1;visibility:visible;transform:translateY(-50%);transition:opacity .8s var(--cout) .15s,transform .8s var(--cout) .15s,visibility 0s}
+.nt-paso{position:absolute;left:var(--m);top:50%;width:min(43vw,640px);transform:translateY(-50%);opacity:0;visibility:hidden;z-index:3;transition:opacity .45s var(--cout),visibility 0s .45s}
+.nt-paso.ver{opacity:1;visibility:visible;transition:opacity .5s var(--cout),visibility 0s}
 .nt-tit{font-family:"Italiana",serif;font-weight:400;font-size:clamp(50px,6vw,108px);line-height:.98;margin:16px 0 26px}
 h3.nt-tit{font-size:clamp(44px,5.2vw,92px)}
 .nt-cuerpo{color:var(--gris);font-size:clamp(17px,1.45vw,23px);line-height:1.5;max-width:30em}
@@ -202,7 +202,7 @@ h3.nt-tit{font-size:clamp(44px,5.2vw,92px)}
 .nt-chico{font-size:clamp(15px,1.15vw,18px)}
 .nt-meta{margin-top:26px;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--gris)}
 .nt-senales{list-style:none;display:flex;flex-wrap:wrap;gap:10px;margin-top:30px;max-width:40em}
-.nt-senales li{font-size:clamp(13px,1vw,15px);letter-spacing:.05em;padding:9px 15px;border:1px solid var(--linea);border-radius:999px;opacity:0;transform:translateY(10px) rotate(var(--g,0deg));transition:opacity .6s var(--cout),transform .6s var(--cout)}
+.nt-senales li{font-size:clamp(13px,1vw,15px);letter-spacing:.05em;padding:9px 15px;border:1px solid var(--linea);border-radius:999px;opacity:0;transform:translateY(10px) rotate(var(--g,0deg));transition:opacity .6s var(--cout),transform .6s var(--cout),background-color .45s,color .45s,border-color .45s}
 .nt-paso.ver .nt-senales li{opacity:1;transform:none}
 .nt-datos{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,4vh,44px) clamp(24px,3.5vw,56px);margin-top:10px}
 .nt-datos dt{font-family:"Instrument Serif",serif;font-size:clamp(68px,8.4vw,140px);line-height:.9;color:#7a2232}
@@ -212,7 +212,7 @@ h3.nt-tit{font-size:clamp(44px,5.2vw,92px)}
 .nt-claro .nt-tit{font-family:"Instrument Serif",serif}
 .nt-claro .nt-cuerpo{color:rgba(241,235,226,.86)}
 .nt-claro .nt-cuerpo em{color:#f1ebe2}
-.nt-centro{left:50%;width:min(88vw,1200px);text-align:center;transform:translate(-50%,-44%)}
+.nt-centro{left:50%;width:min(88vw,1200px);text-align:center;transform:translate(-50%,-50%)}
 .nt-centro.ver{transform:translate(-50%,-50%)}
 .nt-centro .nt-tit{font-size:clamp(42px,5.8vw,104px);line-height:1.02}
 .nt-centro .nt-cuerpo{margin:0 auto;font-family:"Instrument Serif",serif;font-style:italic;font-size:clamp(26px,2.6vw,42px);color:#f1ebe2}
@@ -221,7 +221,7 @@ h3.nt-tit{font-size:clamp(44px,5.2vw,92px)}
 .nt-progreso b i{position:absolute;inset:0;background:currentColor;transform-origin:left;transform:scaleX(0)}
 .nt.oscuro .nt-progreso{color:rgba(241,235,226,.7)}
 @media (max-width:768px){
-  .nt-paso{top:calc(var(--menu) + 54px);width:auto;right:var(--m);transform:translateY(14px)}
+  .nt-paso{top:calc(var(--menu) + 54px);width:auto;right:var(--m);transform:none}
   .nt-paso.ver{transform:none}
   .nt-centro,.nt-centro.ver{left:var(--m);top:50%;transform:translateY(-50%)}
   .nt-datos dt{font-size:56px}
@@ -244,6 +244,46 @@ h3.nt-tit{font-size:clamp(44px,5.2vw,92px)}
 .nt-criterios li{counter-increment:c;position:relative;padding-left:44px;font-size:clamp(16px,1.3vw,20px);line-height:1.5;color:var(--gris)}
 .nt-criterios li::before{content:counter(c,decimal-leading-zero);position:absolute;left:0;top:.2em;font-size:12px;letter-spacing:.12em;color:var(--gris)}
 .nt-criterios b{font-weight:400;color:var(--tinta)}
-.nt-fotos img.contener{object-fit:contain;background:#FBFAF8;padding:3%;box-sizing:border-box}
 .nt.proy{margin-top:0}
 .nt-paso .nt-cuerpo + .nt-cuerpo{margin-top:.9em}
+
+/* ---------- Recorridos · pulido (motor común en proyecto.js) ---------- */
+/* dibujos y planos: enteros, sobre papel, sin velo; la ventana toma su forma */
+.nt-fotos img.dibujo{object-fit:contain;background:#fff;padding:4.5% 5%;box-sizing:border-box}
+.nt-ventana.papel{background:#fff}
+.nt-ventana.papel .nt-velo{opacity:0}
+.nt-ventana.papel .nt-cap{color:rgba(27,20,17,.55)}
+.nt-cap span{transition:opacity .22s}
+/* el texto de cada paso entra en orden: etiqueta, título palabra por palabra, cuerpo y detalles */
+.nt-paso>*{opacity:0;transform:translateY(18px);transition:opacity .7s var(--cout),transform .9s var(--cout)}
+.nt-paso>.nt-tit{opacity:1;transform:none}
+.nt-paso.ver>*{opacity:1;transform:none}
+.nt-paso.ver>:nth-child(1){transition-delay:.08s}
+.nt-paso.ver>:nth-child(3){transition-delay:.4s}
+.nt-paso.ver>:nth-child(4){transition-delay:.5s}
+.nt-paso.ver>:nth-child(5){transition-delay:.58s}
+.nt-tit .pal{display:inline-block;overflow:hidden;vertical-align:top;padding:0 .04em .12em;margin:0 -.04em -.12em}
+.nt-tit .pal>span{display:inline-block;transform:translateY(110%);transition:transform 1s var(--cout);transition-delay:calc(.1s + var(--i) * .05s)}
+.nt-paso.ver .nt-tit .pal>span{transform:none}
+/* listas que siguen a la imagen: se enciende la que se está mostrando */
+.nt-criterios.sincro li{transition:opacity .5s var(--cout)}
+.nt-paso.ver .nt-criterios.sincro li:not(.activo){opacity:.3}
+.nt-criterios li::before{transition:color .5s}
+.nt-criterios.sincro li.activo::before{color:#7a2232}
+.nt-criterios li::after{content:"";position:absolute;left:0;top:1.75em;width:22px;height:1px;background:#7a2232;transform:scaleX(0);transform-origin:left;transition:transform .6s var(--cout)}
+.nt-criterios.sincro li.activo::after{transform:none}
+.nt-senales.sincro li.activo{background:#1b1411;color:#f5f1ea;border-color:#1b1411}
+/* contador de pasos */
+.nt-num{font-style:normal;font-variant-numeric:tabular-nums;letter-spacing:.12em}
+@media (prefers-reduced-motion:reduce){.nt-paso>*,.nt-tit .pal>span{transition:none}}
+/* celular: la lista muestra solo la descripción del punto activo; los demás quedan como títulos */
+@media (max-width:768px){
+  .nt-criterios{gap:10px}
+  .nt-criterios .desc{display:block;max-height:9em;overflow:hidden;transition:max-height .5s var(--cout),opacity .4s}
+  .nt-criterios.sincro li:not(.activo) .desc{max-height:0;opacity:0}
+  .nt-paso .nt-chico{display:none}
+  .nt-senales{gap:7px;margin-top:20px}
+  .nt-senales li{font-size:12px;padding:7px 12px}
+  .nt-progreso>span{display:none}
+  .nt.oscuro .nt-cap{display:none}
+}

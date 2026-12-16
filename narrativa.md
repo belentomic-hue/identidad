@@ -73,3 +73,7 @@ Resultado — Un filtro entre el cuerpo y el paisaje. (Aquí irá el video compl
 
 ## Club · paso nuevo (2026-12-16)
 03 · Traducir · decisiones — Cada criterio, una decisión. (Textos a revisar cuando el proyecto esté cerrado.)
+
+## Versión 2 de los recorridos (2026-12-16)
+Club: Apertura · 01 Investigar · 02 Identificar · 03 Traducir · 04 Decidir · 05 Recorrer · 06 El objeto · 07 Resultado («Del edificio existente al club.») · Cierre («El tiempo vuelve a ser tuyo.» + video próximamente).
+Refugio: Apertura · 01 Leer el lugar · 02 Estudiar al usuario · 03 Identificar la tensión · 04 Traducir · 05 Analogías (el bote / el pez y el ala / una piel) · 06 Construir (la escama / el soporte / el gesto) · 07 Resultado («La maqueta.») · Cierre («Un filtro entre el cuerpo y el paisaje.»).

@@ -54,3 +54,14 @@
 - Refugio: a pedido, menos lámina — ventanas con renders y maqueta; solo queda el esquema «viento»; lo de la lámina pasa al texto.
 - Nueva sección `#refugio` «Habitar el viento» (Espacios · 02), 8 pasos: lugar, usuario, tensión, traducir, analogías, construir, resultado. Imágenes en img/rf (recortes de la lámina, grillas recompuestas, maqueta y renders).
 - Siguiente: Para otros · Azul Studio × Gimaguas.
+
+## 2026-12-16 · Pulido de los recorridos (club y refugio)
+- Nunca más páginas del PDF tal cual: de las señales se usan solo sus fotos, sacadas del PDF original (img/nt/sen-*.jpg). De la lámina del refugio, solo esquemas sueltos y sin texto (v2–v4, a-bote, a-pez, e2, e3).
+- Un solo motor para todos los proyectos (proyecto.js); club.js queda solo con la lluvia de puntos y el vuelo desde el menú.
+- La ventana toma la forma del dibujo o plano que muestra (class="ajustar" / "dibujo"); los dibujos van enteros sobre papel blanco, sin velo.
+- Las imágenes entran como cortina que sube, con la cámara avanzando; el rótulo cambia con un fundido.
+- Títulos que suben palabra por palabra; etiqueta, cuerpo y detalles entran en orden.
+- Listas sincronizadas con la imagen (criterios, decisiones, señales, analogías, construcción); en celular solo se abre la descripción del punto activo.
+- Contador de pasos (01 / 09) junto a la barra.
+- Club en 9 pasos: el modelo 3D y las plantas pasan a «07 · Resultado»; el cierre a pantalla completa queda para el video.
+- Refugio en 9 pasos: lugar, usuario, tensión, traducir (envolver/contraer/proyectar), analogías, construir, resultado (maqueta) y cierre.
