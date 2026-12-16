@@ -35,7 +35,7 @@ Criterio: el centro es la investigación y el usuario (es un ramo de New Trends)
 2. Observar: «Mirar a otros.» Buscamos señales en la ciudad, en la prensa de diseño y en la hotelería. Gente que come sola en una barra y lo disfruta. Cápsulas para desconectarse veinte minutos. Rituales lentos en casa.
 3. La base: «Lo que sostiene la idea.» 21 señales · 5 referentes (de Eenmaal a Somadome) · 2 fuerzas (más personas viviendo solas y un relato nuevo sobre estar a solas) · 3 horizontes (2026, 2035, 2050; el club se ubica en 2035).
 4. La tendencia: «Estar a solas dejó de ser una carencia.» Soledad voluntaria: estar con uno mismo se elige, como higiene mental, como dominio del propio tiempo, como un lujo cotidiano.
-5. Para quién: «Personas que lo cargan todo.» Adultos con trabajo, familia o personas a su cargo, que necesitan una hora propia fuera de la casa y de la oficina… *No huyen de los demás: eligen cuándo encontrarse.* En la investigación lo llamamos Mindful Autonomist. Me reconozco en él, pero el club no es para una persona: es una comunidad que comparte el silencio.
+5. Para quién: «Personas que lo cargan todo.» Adultos con trabajo, familia o personas a su cargo, que necesitan una hora propia fuera de la casa y de la oficina… *No huyen de los demás: eligen cuándo encontrarse.* Lo llamamos Mindful Autonomist. Algo de mí vive en él, pero el club no se piensa para uno: se arma con silencios que se acompañan.
 6. La visión: «Un lugar fuera de casa para estar a solas, sin tener que explicarlo.» Entiendo el club como un umbral: se cruza para dejar la ciudad afuera.
 
 
