@@ -60,3 +60,16 @@ Criterio: es un portafolio, no la entrega del ramo. Se cuenta la investigación,
 5. La pieza y el objeto: «Mitad blanda, mitad firme.» Módulos de roble ensamblados con tarugos que cambian de función al girarlos: asiento, mesa, respaldo o apoyo para entrenar. · Módulos de menos de 8 kg
 6. Resultado: «El tiempo vuelve a ser tuyo.» Plantas, modelo 3D, renders y una web para presentar el club.
 (Las versiones anteriores de 7 y 14 pasos quedan arriba como historial.)
+
+## Habitar el viento · versión 1 (2026-12-16)
+0 Habitar el viento — Refugio y mirador en el Paso de los Vientos, Torres del Paine. Un volumen permeable que desacelera el viento para volverlo habitable. (Taller de Espacios III · UDD · 2026 · Concurso CORMA, 3.er lugar)
+01 Leer el lugar — El umbral atmosférico. Ráfagas de hasta 120 km/h, –3 °C en invierno, ~700 mm de lluvia.
+02 Estudiar al usuario — Un cuerpo en tránsito. ~130 km con 20–30 kg; pausas en campamentos, cruces y miradores.
+03 Identificar la tensión — Refugio y mirador. Compresión para resguardarse, apertura para mirar.
+04 Traducir — Diseñar con el viento, no contra él. Envolver / Contraer / Proyectar.
+05 Analogías — Un bote, un pez y un ala.
+06 Construir — Escamas en movimiento. Pino Oregón, vigas curvas perforadas, ejes tubulares, apertura hasta 45°.
+Resultado — Un filtro entre el cuerpo y el paisaje. (Aquí irá el video completo.)
+
+## Club · paso nuevo (2026-12-16)
+03 · Traducir · decisiones — Cada criterio, una decisión. (Textos a revisar cuando el proyecto esté cerrado.)

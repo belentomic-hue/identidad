@@ -179,7 +179,7 @@ html.sin-scroll{overflow:hidden}
    Mi voz (Italiana sobre papel) cuenta cómo nace; el "video" del club se mueve solo
    y cambia de tamaño con cada paso. Adentro, la identidad del club: Instrument Serif,
    crema #f1ebe2 sobre penumbra #1b1411 y acento burdeo #7a2232. */
-.nt{position:relative;height:960vh;margin-top:-100vh}   /* se monta sobre el final de la portada: uno sale del otro */
+.nt{position:relative;height:1080vh;margin-top:-100vh}   /* se monta sobre el final de la portada: uno sale del otro */
 .nt-pin{position:sticky;top:0;height:100vh;overflow:hidden}
 .nt-ventana{position:absolute;left:0;top:0;width:100px;height:100px;overflow:hidden;border-radius:40px;background:#1b1411;will-change:transform,width,height;z-index:1;transform-origin:0 0;box-shadow:0 30px 60px -30px rgba(27,20,17,.35);isolation:isolate}
 .nt-fotos{position:absolute;inset:0}
@@ -244,3 +244,5 @@ h3.nt-tit{font-size:clamp(44px,5.2vw,92px)}
 .nt-criterios li{counter-increment:c;position:relative;padding-left:44px;font-size:clamp(16px,1.3vw,20px);line-height:1.5;color:var(--gris)}
 .nt-criterios li::before{content:counter(c,decimal-leading-zero);position:absolute;left:0;top:.2em;font-size:12px;letter-spacing:.12em;color:var(--gris)}
 .nt-criterios b{font-weight:400;color:var(--tinta)}
+.nt-fotos img.contener{object-fit:contain;background:#FBFAF8;padding:3%;box-sizing:border-box}
+.nt.proy{margin-top:0}

@@ -17,7 +17,7 @@
   const fotos = [...nt.querySelectorAll('.nt-fotos img')].map(el => {
     const [fx, fy] = el.dataset.f.split(' ').map(Number);
     el.style.transformOrigin = `${fx}% ${fy}%`;
-    return { el, z: +el.dataset.z, c: el.dataset.c, a: +el.dataset.desde, b: +el.dataset.hasta, e: +(el.dataset.e || 1) };
+    return { el, z: +el.dataset.z, c: el.dataset.c, a: +el.dataset.desde, b: +el.dataset.hasta, contener: el.classList.contains('contener') };
   });
   const cap = nt.querySelector('.nt-cap span');
   const capCaja = nt.querySelector('.nt-cap');
@@ -37,22 +37,22 @@
      Al bajar solo cambian el tamaño y el lugar. "lleno" = casi toda la pantalla, con un margen. */
   // La forma es siempre casi cuadrada; el tamaño acompaña lo que se cuenta.
   const ESCRITORIO = [
-    { x: .5, y: .1, w: .45, h: .8 },        // 0 apertura: la fachada vista desde la vereda
-    { x: .56, y: .15, w: .39, h: .7 },      // 1 investigar
-    { lleno: true },                        // 2 identificar: la tendencia envuelve
-    { x: .58, y: .18, w: .37, h: .66 },     // 3 traducir: la cámara llega a la puerta
-    { lleno: true },                        // 4 recorrer: se cruza y se recorre el edificio
-    { x: .57, y: .13, w: .39, h: .74 },     // 5 la pieza y el objeto
-    { lleno: true }                         // 6 resultado
+    { x: .5, y: .1, w: .45, h: .8 },        // 0 apertura
+    { x: .55, y: .1, w: .4, h: .8 },        // 1 investigar: páginas de las señales
+    { lleno: true },                        // 2 identificar
+    { x: .57, y: .15, w: .38, h: .7 },      // 3 traducir: el modelo
+    { x: .58, y: .08, w: .37, h: .84 },     // 4 decisiones: las plantas
+    { lleno: true },                        // 5 recorrer
+    { x: .57, y: .13, w: .39, h: .74 },     // 6 la pieza y el objeto
+    { lleno: true }                         // 7 resultado: el video
   ];
   const CELULAR = [
-    { x: .05, y: .5, w: .9, h: .45 }, { x: .1, y: .64, w: .8, h: .32 }, { lleno: true }, { x: .14, y: .68, w: .72, h: .28 },
-    { lleno: true }, { x: .1, y: .62, w: .8, h: .34 }, { lleno: true }
+    { x: .05, y: .5, w: .9, h: .45 }, { x: .12, y: .6, w: .76, h: .36 }, { lleno: true }, { x: .14, y: .66, w: .72, h: .3 },
+    { x: .2, y: .7, w: .6, h: .27 }, { lleno: true }, { x: .1, y: .62, w: .8, h: .34 }, { lleno: true }
   ];
-  // Cuánto scroll toma cada paso: el recorrido es el más largo, para que se vea el edificio entero.
-  const PESOS = [1, 1, 1, 1, 2.3, 1.1, 1.3];
+  const PESOS = [1, 1.2, 1, 1, 1.3, 1.6, 1.2, 1.3];
   const ACUM = PESOS.reduce((a, p) => (a.push(a[a.length - 1] + p), a), [0]), TOTAL_P = ACUM[ACUM.length - 1];
-  function pasoDe(f) {   // de la fracción de scroll (0–1) al paso (0–6, con decimales)
+  function pasoDe(f) {
     const u = f * TOTAL_P; let k = 0; while (k < PESOS.length - 1 && u > ACUM[k + 1]) k++;
     return clamp(k - .5 + (u - ACUM[k]) / PESOS[k], 0, PESOS.length - 1);
   }
@@ -79,9 +79,9 @@
       f.on = true;
       const op = i === 0 ? 1 : ss(f.a, f.a + .22, s);
       const u = clamp((s - f.a) / (f.b - f.a + .3));
-      const avance = f.z >= 0 ? f.z * (i === 0 ? Math.pow(u, 2.4) : u) : -f.z * (1 - u);
+      const avance = f.z >= 0 ? f.z * u : -f.z * (1 - u);
       const respira = reduce ? 0 : .012 * Math.sin(t * .35 + i * 1.7);
-      const esc = 1.03 + avance + respira;
+      const esc = (f.contener ? 1 : 1.03) + avance + respira;
       const bx = reduce ? 0 : Math.sin(t * .5 + i) * 3, by = reduce ? 0 : Math.cos(t * .4 + i) * 2.5;
       f.el.style.opacity = op;
       f.el.style.zIndex = 10 + i;
