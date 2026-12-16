@@ -51,5 +51,6 @@
 - Club: nuevo paso «03 · Traducir · decisiones» («Cada criterio, una decisión.»): degradado → dos plantas, baja estimulación → materia y luz, lugar propio → tres tamaños, y la tensión estar a solas sin aislarse. Ahora son 8 pasos.
 - Club: las ventanas muestran fachada, páginas de señales, usuario, modelo, plantas, renders del recorrido y el objeto. En Resultado queda un espacio para el video completo («Video del recorrido · pronto»).
 - Nuevo `proyecto.js`: motor genérico de recorrido para los demás proyectos (configuración en data-marcos / data-pesos). Láminas y planos con `class="contener"`, sin recorte.
+- Refugio: a pedido, menos lámina — ventanas con renders y maqueta; solo queda el esquema «viento»; lo de la lámina pasa al texto.
 - Nueva sección `#refugio` «Habitar el viento» (Espacios · 02), 8 pasos: lugar, usuario, tensión, traducir, analogías, construir, resultado. Imágenes en img/rf (recortes de la lámina, grillas recompuestas, maqueta y renders).
 - Siguiente: Para otros · Azul Studio × Gimaguas.

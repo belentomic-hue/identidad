@@ -246,3 +246,4 @@ h3.nt-tit{font-size:clamp(44px,5.2vw,92px)}
 .nt-criterios b{font-weight:400;color:var(--tinta)}
 .nt-fotos img.contener{object-fit:contain;background:#FBFAF8;padding:3%;box-sizing:border-box}
 .nt.proy{margin-top:0}
+.nt-paso .nt-cuerpo + .nt-cuerpo{margin-top:.9em}
