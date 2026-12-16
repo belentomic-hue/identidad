@@ -41,6 +41,8 @@
 
 - Ventanas del video siempre casi cuadradas: ya no hay franjas ni verticales angostas. Lo que cuenta la arquitectura es el tamaño: la pieza es la ventana más chica (lo íntimo), la cocina la más grande, y llegar, encontrarse y el cierre van a pantalla completa.
 
+- Club reducido a 7 pasos con foco de portafolio (investigación, lo que se observó y cómo se tradujo), tono profesional: apertura, 01 Investigar (21 señales, 5 referentes, las 5 señales que sostienen el proyecto), 02 Identificar (soledad voluntaria y el usuario, pantalla completa), 03 Traducir (tres criterios: degradado, baja estimulación, lugar propio por hora), 04 Recorrer (la cámara cruza la puerta y recorre el edificio; es el tramo más largo del scroll), 05 La pieza y el objeto, Resultado. Se quitaron los pasos que describían cada espacio. El paso de cada tramo se calcula con pesos (PESOS en club.js).
+
 ## Siguiente
 - Visto bueno del menú.
 - Apartado Espacios: Club de bienestar (New Trends) con recorrido por los renders.

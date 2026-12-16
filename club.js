@@ -35,29 +35,27 @@
   /* Marcos del video en cada paso, en fracciones de la pantalla.
      La forma no cambia nunca: siempre las cuatro esquinas redondeadas con el mismo radio.
      Al bajar solo cambian el tamaño y el lugar. "lleno" = casi toda la pantalla, con un margen. */
-  // La forma es siempre casi cuadrada; el tamaño cuenta la arquitectura (compresión y apertura).
+  // La forma es siempre casi cuadrada; el tamaño acompaña lo que se cuenta.
   const ESCRITORIO = [
     { x: .5, y: .1, w: .45, h: .8 },        // 0 apertura: la fachada vista desde la vereda
-    { x: .53, y: .13, w: .42, h: .74 },     // 1 el encargo
-    { x: .49, y: .09, w: .48, h: .82 },     // 2 observar: mirar en grande
-    { x: .58, y: .42, w: .38, h: .5 },      // 3 la base: los datos mandan, la imagen se corre
-    { lleno: true },                        // 4 la tendencia envuelve
-    { x: .52, y: .11, w: .45, h: .78 },     // 5 para quién
-    { lleno: true },                        // 6 la visión: la cámara llega a la puerta
-    { lleno: true },                        // 7 llegar: se cruzó el umbral
-    { x: .6, y: .22, w: .32, h: .56 },      // 8 prepararse: una pausa, más chico
-    { x: .5, y: .1, w: .46, h: .8 },        // 9 habitar: se abre el pasillo
-    { x: .62, y: .26, w: .28, h: .5 },      // 10 la pieza: la más chica, lo íntimo
-    { x: .47, y: .07, w: .5, h: .86 },      // 11 comer: la más grande, el centro que abre
-    { lleno: true },                        // 12 encontrarse: la apertura máxima
-    { lleno: true }                         // 13 cierre
+    { x: .56, y: .15, w: .39, h: .7 },      // 1 investigar
+    { lleno: true },                        // 2 identificar: la tendencia envuelve
+    { x: .58, y: .18, w: .37, h: .66 },     // 3 traducir: la cámara llega a la puerta
+    { lleno: true },                        // 4 recorrer: se cruza y se recorre el edificio
+    { x: .57, y: .13, w: .39, h: .74 },     // 5 la pieza y el objeto
+    { lleno: true }                         // 6 resultado
   ];
   const CELULAR = [
-    { x: .05, y: .5, w: .9, h: .45 }, { x: .1, y: .58, w: .8, h: .37 }, { x: .06, y: .66, w: .88, h: .3 }, { x: .38, y: .74, w: .58, h: .21 },
-    { lleno: true }, { x: .5, y: .76, w: .44, h: .2 }, { lleno: true }, { lleno: true },
-    { x: .2, y: .66, w: .6, h: .3 }, { x: .1, y: .62, w: .8, h: .34 }, { x: .3, y: .74, w: .4, h: .19 }, { x: .04, y: .6, w: .92, h: .36 },
-    { lleno: true }, { lleno: true }
+    { x: .05, y: .5, w: .9, h: .45 }, { x: .1, y: .64, w: .8, h: .32 }, { lleno: true }, { x: .14, y: .68, w: .72, h: .28 },
+    { lleno: true }, { x: .1, y: .62, w: .8, h: .34 }, { lleno: true }
   ];
+  // Cuánto scroll toma cada paso: el recorrido es el más largo, para que se vea el edificio entero.
+  const PESOS = [1, 1, 1, 1, 2.3, 1.1, 1.3];
+  const ACUM = PESOS.reduce((a, p) => (a.push(a[a.length - 1] + p), a), [0]), TOTAL_P = ACUM[ACUM.length - 1];
+  function pasoDe(f) {   // de la fracción de scroll (0–1) al paso (0–6, con decimales)
+    const u = f * TOTAL_P; let k = 0; while (k < PESOS.length - 1 && u > ACUM[k + 1]) k++;
+    return clamp(k - .5 + (u - ACUM[k]) / PESOS[k], 0, PESOS.length - 1);
+  }
   const radio = () => innerWidth <= 768 ? 24 : 40;
   const margen = () => innerWidth <= 768 ? 10 : 16;
   function enPx(F, vw, vh) {
@@ -238,7 +236,7 @@
       if (fS === null) fS = fReal;
       fS += (fReal - fS) * (reduce ? 1 : 1 - Math.exp(-dt * 6));   // con inercia, como la portada
       const M = vw <= 768 ? CELULAR : ESCRITORIO, N = M.length;
-      const s = fS * (N - 1), k = Math.min(N - 2, Math.floor(s)), e = io(ss(.2, .8, s - k));
+      const s = pasoDe(fS), k = Math.min(N - 2, Math.floor(s)), e = io(ss(.2, .8, s - k));
       const A = enPx(M[k], vw, vh), B = enPx(M[k + 1], vw, vh);
       const x = mix(A.x, B.x, e), y = mix(A.y, B.y, e), w = mix(A.w, B.w, e), h = mix(A.h, B.h, e);
       ventana.style.transform = `translate3d(${x}px,${y}px,0)`;
@@ -263,9 +261,7 @@
       const oscuro = w > vw * .85 && h > vh * .85;
       nt.classList.toggle('oscuro', oscuro);
       if (menu) menu.classList.toggle('sobre-imagen', oscuro && r.top <= 0);
-      const parte2 = s > 6.5;
-      if (etiquetaParte && etiquetaParte.dataset.p !== String(parte2)) { etiquetaParte.dataset.p = String(parte2); etiquetaParte.textContent = parte2 ? 'Parte 2 · Entrar al club' : 'Parte 1 · Cómo nace'; }
-      if (barra) barra.style.transform = `scaleX(${parte2 ? clamp((s - 6.5) / 6.5) : clamp(s / 6.5)})`;
+      if (barra) barra.style.transform = `scaleX(${fS})`;
       video(s, now / 1000);
     } else if (menu && nt.classList.contains('oscuro')) {
       nt.classList.remove('oscuro'); menu.classList.remove('sobre-imagen');

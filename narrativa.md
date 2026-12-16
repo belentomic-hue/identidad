@@ -48,3 +48,15 @@ Criterio: la cámara recorre el edificio en orden; el tamaño del video cuenta l
 11. Comer (grande): «En el centro, la cocina.» Ocupa todo el núcleo del edificio y cocina snacks, postres y platos de autor. Comer a solas, sin incomodidad. · 55,6 m²
 12. Encontrarse (pantalla completa): «Bajo el vidrio, un olivo.» Patio de doble altura con barra en arco y mesas largas. Se puede pausar la reserva para un café, o sentarse entre otros sin tener que hablar. · 86 m²
 13. Cierre: «El tiempo vuelve a ser tuyo.» De la calle al silencio del segundo piso, cada miembro decide hasta dónde entra.
+
+
+## Club de bienestar · versión portafolio (7 pasos, vigente)
+Criterio: es un portafolio, no la entrega del ramo. Se cuenta la investigación, lo observado y cómo se tradujo; no cada espacio. Tono profesional, preciso.
+0. Apertura: «Club de bienestar». Un club privado para estar a solas fuera de casa. Parte de una investigación de tendencias y termina en un espacio y un objeto. · New Trends · Elisava · 2026
+1. Investigar: «Leer las señales.» Registramos 21 señales de cambio en la ciudad, el diseño y la hotelería, y estudiamos cinco referentes a fondo, de Eenmaal a Somadome. Cinco señales sostienen el proyecto (Comer a solas, Santuarios análogos, Espacios sensoriales, Micro-departamentos, Santuarios rituales).
+2. Identificar: «Soledad voluntaria.» Las señales convergen en una megatendencia: estar a solas deja de ser una carencia y pasa a ser una elección. El usuario, el Mindful Autonomist, es un adulto con alta carga que busca una hora propia fuera de la casa y de la oficina.
+3. Traducir: «De la tendencia al espacio.» Un degradado (de lo social a lo silencioso) · Baja estimulación (penumbra ámbar, materiales cálidos, sin pantallas a la vista) · Un lugar propio por hora (piezas que se adaptan al usuario).
+4. Recorrer: «Un edificio reciclado, en dos plantas.» Recepción, camarines, piezas en torno a una cocina vidriada y un patio de doble altura bajo techo de vidrio. · 870 m² · 14 piezas en tres tamaños
+5. La pieza y el objeto: «Mitad blanda, mitad firme.» Módulos de roble ensamblados con tarugos que cambian de función al girarlos: asiento, mesa, respaldo o apoyo para entrenar. · Módulos de menos de 8 kg
+6. Resultado: «El tiempo vuelve a ser tuyo.» Plantas, modelo 3D, renders y una web para presentar el club.
+(Las versiones anteriores de 7 y 14 pasos quedan arriba como historial.)
