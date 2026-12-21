@@ -28,7 +28,7 @@
   }
 
   // Descargas con progreso real (los tamaños se conocen: el servidor puede comprimir y mentir el largo)
-  const T_MOTOR = 686300, T_PUNTOS = 512000;
+  const T_MOTOR = 686300, T_PUNTOS = 682668;
   const bytes = { motor: 0, puntos: 0 };
   async function bajar(url, k) {
     const res = await fetch(url);
@@ -49,7 +49,12 @@
     s.src = URL.createObjectURL(new Blob([b], { type: 'text/javascript' }));
     s.onload = ok; s.onerror = mal; document.head.appendChild(s);
   }));
-  const puntos = bajar('img/belen-puntos.bin', 'puntos');
+  // los puntos viajan en base64 (img/belen-puntos.txt): 8 bytes por punto
+  const puntos = bajar('img/belen-puntos.txt', 'puntos').then(b => {
+    const s = new TextDecoder().decode(b).trim(), bin = atob(s), out = new Uint8Array(bin.length);
+    for (let i = 0; i < bin.length; i++) out[i] = bin.charCodeAt(i);
+    return out.buffer;
+  });
   (document.fonts ? document.fonts.ready : Promise.resolve()).then(() => { reg('tipos').textContent = 'OK'; });
 
   let mostrado = 0, encendidos = 0, todo = false;
