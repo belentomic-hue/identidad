@@ -66,11 +66,18 @@ img{display:block}
 /* marcos de cámara */
 .rec{position:absolute;z-index:7;aspect-ratio:4/3;background:#111;box-shadow:0 1px 0 rgba(255,255,255,.4),0 18px 40px -26px rgba(0,0,0,.6);
   transform-origin:50% 50%;scale:1 .02;transition:opacity .2s,scale .7s var(--sale)}
-.rec img{width:100%;height:100%;object-fit:cover;filter:grayscale(.35) sepia(.35) contrast(1.25) brightness(.85)}
+.rec{display:block;overflow:hidden;cursor:none}
+.rec img{width:100%;height:100%;object-fit:cover;filter:grayscale(.35) sepia(.35) contrast(1.25) brightness(.85);transition:filter .6s var(--sale),scale 1s var(--sale)}
+.rec:hover img,.rec:focus-visible img{filter:none;scale:1.05}
+.r-dicho,.r-ver{transition:opacity .3s,translate .4s var(--sale)}
+.r-ver{right:16px;bottom:13px;opacity:0;translate:0 6px}
+.rec:hover .r-dicho,.rec:focus-visible .r-dicho{opacity:0}
+.rec:hover .r-ver,.rec:focus-visible .r-ver{opacity:1;translate:0 0}
+.rec:focus-visible{outline:1px solid var(--rojo);outline-offset:4px}
 .rec::before{content:"";position:absolute;inset:9px;border:1px solid rgba(255,255,255,.75);pointer-events:none;
   -webkit-mask:linear-gradient(#000 0 0) top left/14px 14px no-repeat,linear-gradient(#000 0 0) top right/14px 14px no-repeat,linear-gradient(#000 0 0) bottom left/14px 14px no-repeat,linear-gradient(#000 0 0) bottom right/14px 14px no-repeat;
           mask:linear-gradient(#000 0 0) top left/14px 14px no-repeat,linear-gradient(#000 0 0) top right/14px 14px no-repeat,linear-gradient(#000 0 0) bottom left/14px 14px no-repeat,linear-gradient(#000 0 0) bottom right/14px 14px no-repeat}
-.rec::after{content:attr(data-n);position:absolute;left:calc(100% + 10px);top:0;font-family:var(--mono);font-size:11px;color:var(--tinta)}
+.rec::after{content:attr(data-n);overflow:visible;position:absolute;left:calc(100% + 10px);top:0;font-family:var(--mono);font-size:11px;color:var(--tinta)}
 .rec span{position:absolute;font-family:var(--mono);font-size:9px;letter-spacing:.08em;color:#f2efe8;text-shadow:0 0 2px rgba(0,0,0,.6)}
 .r-rec{left:16px;top:14px}.r-rec::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:#ff2d1a;margin-right:5px;animation:rec 1.2s steps(1) infinite}
 @keyframes rec{50%{opacity:0}}
@@ -97,16 +104,25 @@ img{display:block}
 
 /* índice: los capítulos repartidos bajo el titular */
 .indice{display:flex;justify-content:space-between;margin-top:18px;padding-top:12px;border-top:1px solid var(--linea);font-family:var(--mono);font-size:12px;letter-spacing:.05em;text-transform:uppercase}
-.indice a{display:flex;align-items:baseline;gap:8px;position:relative;opacity:0;translate:0 6px;transition:opacity .6s var(--sale),translate .6s var(--sale)}
+.indice a{display:flex;align-items:baseline;gap:8px;position:relative;opacity:0;translate:0 6px;
+  transition:opacity .6s var(--sale),translate .6s var(--sale)}
 .hoja[data-fase="lista"] .indice a{opacity:1;translate:0 0}
 .indice a:nth-child(1){transition-delay:.55s}.indice a:nth-child(2){transition-delay:.61s}.indice a:nth-child(3){transition-delay:.67s}
 .indice a:nth-child(4){transition-delay:.73s}.indice a:nth-child(5){transition-delay:.79s}.indice a:nth-child(6){transition-delay:.85s}
-.hoja[data-fase="lista"] .indice a:hover{transition-delay:0s}
-.i-n{color:var(--gris);font-size:10px}
-.i-t{font-family:var(--sans);font-size:clamp(14px,1.15vw,17px);letter-spacing:-.005em;text-transform:none;transition:font-size .25s}
-.indice a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:1px;background:var(--rojo);scale:0 1;transform-origin:left;transition:scale .35s var(--sale)}
-.indice a:hover::after,.indice a:focus-visible::after{scale:1}
-.indice a:hover .i-t,.indice a:focus-visible .i-t{font-family:var(--serif);font-style:italic;font-size:clamp(16px,1.35vw,20px)}
+/* una vez que entró todo, sin retrasos: el hover responde al instante */
+.hoja.asentada .indice a{transition-delay:0s;transition-duration:.45s}
+.hoja.asentada .indice:hover a:not(:hover){opacity:.35}
+.i-n{color:var(--gris);font-size:10px;transition:color .3s}
+/* el nombre rueda dentro de su caja: la sans sube y entra la serif cursiva, sin mover a nadie */
+.i-t{display:grid;overflow:hidden;font-size:clamp(14px,1.15vw,17px);line-height:1.25;text-transform:none;letter-spacing:-.005em}
+.i-t>span{grid-area:1/1;transition:translate .55s cubic-bezier(.65,0,.25,1)}
+.i-t>span:first-child{font-family:var(--sans)}
+.i-t>span:last-child{font-family:var(--serif);font-style:italic;font-size:1.14em;letter-spacing:0;translate:0 105%}
+.indice a:hover .i-t>span:first-child,.indice a:focus-visible .i-t>span:first-child{translate:0 -105%}
+.indice a:hover .i-t>span:last-child,.indice a:focus-visible .i-t>span:last-child{translate:0 0}
+.indice a:hover .i-n,.indice a:focus-visible .i-n{color:var(--rojo)}
+.indice a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:1px;background:var(--rojo);scale:0 1;transform-origin:right;transition:scale .5s cubic-bezier(.65,0,.25,1)}
+.indice a:hover::after,.indice a:focus-visible::after{scale:1;transform-origin:left}
 .indice a:focus-visible{outline:none}
 
 .pista{position:absolute;right:var(--m);bottom:var(--m);z-index:8;display:flex;flex-direction:column;align-items:flex-end;gap:4px;font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;transition:opacity 1s 1.8s}
@@ -155,3 +171,13 @@ img{display:block}
 .c-marca.m1{translate:calc(110px + 14px) -50%}.c-marca.m1::before{left:-12px;top:50%;width:6px;height:1px}
 .c-marca.m2{translate:-50% calc(110px + 14px)}.c-marca.m2::before{left:50%;top:-12px;width:1px;height:6px}
 .c-marca.m3{translate:calc(-100% - 110px - 14px) -50%}.c-marca.m3::before{right:-12px;top:50%;width:6px;height:1px}
+
+/* la mira se abre sobre lo que se puede apretar */
+.mira i{transition:scale .35s var(--sale),rotate .35s var(--sale)}
+.mira.sobre i{scale:2.1;rotate:45deg}
+.mira.sobre span{color:var(--rojo)}
+/* aviso: capítulo aún en construcción */
+.aviso{position:absolute;left:50%;top:50%;z-index:26;white-space:nowrap;translate:-50% 10px;opacity:0;pointer-events:none;
+  font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;background:var(--tinta);color:var(--papel);padding:8px 12px;
+  transition:opacity .35s var(--sale),translate .35s var(--sale)}
+.aviso.ver{opacity:1;translate:-50% 0}

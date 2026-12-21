@@ -83,3 +83,5 @@
 - Ajuste: se quitan el sello negro del titular, «portafolio de diseño», «Barcelona — Santiago» y los relojes. Los capítulos van repartidos bajo el titular, solo con su número y nombre (sin cantidad de proyectos).
 - Se agregan una cita provisoria abajo a la izquierda (Instrument Serif itálica, comilla roja) y un tercer marco REC (02 · Azul Studio × Gimaguas) que cuelga de la regla a la derecha.
 - Cita en una sola línea y más chica; firma «— Belén Tomic Torres».
+- Fluidez del índice: el nombre rueda dentro de su propia caja (sans → serif cursiva) sin cambiar de ancho, así nada se corre; los demás se atenúan; subrayado rojo que entra y sale por lados opuestos; sin retrasos una vez armada la portada.
+- Los marcos REC son enlaces a su proyecto (#club, #refugio, #azul): al pasar se colorean, se acercan y dicen «Ver proyecto →». Mientras el capítulo no exista, aparece un aviso «… · en construcción» junto al clic. La mira del cursor se abre en X sobre lo que se puede apretar.

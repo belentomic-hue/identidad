@@ -232,7 +232,27 @@
   function abrir() {
     fase = 'lista'; hoja.dataset.fase = 'lista';
     dibujarLineas(true);
+    setTimeout(() => hoja.classList.add('asentada'), 2200);   // ya entró todo: el hover sin retrasos
   }
+
+  // índice: cada nombre tiene su copia en serif cursiva para rodar en el hover
+  hoja.querySelectorAll('.indice .i-t').forEach(t => {
+    const txt = t.textContent; t.innerHTML = `<span>${txt}</span><span aria-hidden="true">${txt}</span>`;
+  });
+
+  // fotos e índice llevan a su proyecto; mientras no exista, avisa
+  const aviso = hoja.querySelector('.aviso'); let avisoT = 0;
+  hoja.querySelectorAll('.indice a, a.rec').forEach(a => a.addEventListener('click', e => {
+    const id = a.getAttribute('href').slice(1), destino = document.getElementById(id);
+    if (destino) return;                         // cuando el capítulo exista, el enlace funciona solo
+    e.preventDefault();
+    const nombre = a.querySelector('.i-t span') ? a.querySelector('.i-t span').textContent : a.getAttribute('aria-label').replace('Ver ', '');
+    aviso.textContent = `${nombre} · en construcción`;
+    aviso.style.left = Math.min(innerWidth - 160, Math.max(160, e.clientX)) + 'px';
+    aviso.style.top = Math.min(innerHeight - 50, e.clientY + 26) + 'px';
+    aviso.classList.add('ver'); clearTimeout(avisoT);
+    avisoT = setTimeout(() => aviso.classList.remove('ver'), 1800);
+  }));
 
   // líneas, nodos y tiempos: se calculan desde los puntos reales del retrato
   const svg = document.getElementById('lineas');
@@ -313,9 +333,11 @@
   const recTC = [...hoja.querySelectorAll('.r-tc')];
   const reloj = document.getElementById('reloj');
   addEventListener('pointermove', e => { raton.x = e.clientX; raton.y = e.clientY; raton.dentro = true; }, { passive: true });
+  let sobre = null;
+  hoja.addEventListener('pointerover', e => { sobre = e.target.closest('a'); mira.classList.toggle('sobre', !!sobre); });
   document.addEventListener('pointerleave', () => { raton.dentro = false; });
   const hora = tz => new Intl.DateTimeFormat('es-CL', { timeZone: tz, hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: false }).format(new Date());
-  let ultimoSeg = -1, lx = 0, ly = .6, prev = 0, bandaT = -1;
+  let ultimoSeg = -1, lx = 0, ly = .6, prev = 0, bandaT = -1, mx2 = innerWidth / 2, my2 = innerHeight / 2;
 
   function cuadro(now) {
     const dt = Math.min(.05, (now - (prev || now)) / 1000); prev = now;
@@ -343,9 +365,10 @@
     renderer.render(scene, camera);
 
     // mira, coordenadas, códigos de tiempo y relojes
-    mira.style.transform = `translate(${raton.x}px,${raton.y}px)`;
+    mx2 += (raton.x - mx2) * (1 - Math.exp(-dt * 28)); my2 += (raton.y - my2) * (1 - Math.exp(-dt * 28));
+    mira.style.transform = `translate3d(${mx2}px,${my2}px,0)`;
     const cx = (lx / 1).toFixed(2), cy = (ly / 1).toFixed(2);
-    miraT.textContent = `x ${cx} · y ${cy}`;
+    miraT.textContent = sobre ? 'ver' : `x ${cx} · y ${cy}`;
     coord.textContent = `x ${cx} · y ${cy}`;
     const f = Math.floor(t * 24);
     const tc = `${pad(f / 86400)}:${pad(f / 1440 % 60)}:${pad(f / 24 % 60)}:${pad(f % 24)}`;
