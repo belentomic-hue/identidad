@@ -254,7 +254,7 @@
     tiempo(oX - 60, oY - 9);
     if (!movil) {
       // “HACE” → mano
-      const nH = notas[1], hX = A.mano.x - w * .17, hY = Math.min(A.mano.y + h * .14, h - 255);
+      const nH = notas[1], hX = A.mano.x - w * .17, hY = Math.min(A.mano.y + h * .16, h - 70);
       nH.style.left = hX + 'px'; nH.style.top = hY + 'px'; nH.style.display = '';
       const hW = nH.offsetWidth;
       linea(`M${hX + hW + 10} ${hY} L${A.mano.x - 30} ${hY} L${A.mano.x - 8} ${A.mano.y + 6}`); nodo(hX + hW + 10, hY); nodo(A.mano.x - 8, A.mano.y + 6);
@@ -348,7 +348,7 @@
     const tc = `${pad(f / 86400)}:${pad(f / 1440 % 60)}:${pad(f / 24 % 60)}:${pad(f % 24)}`;
     recTC.forEach((el, i) => { el.textContent = i ? `00:${pad(f / 1440 % 60 + 12)}:${pad((f / 24 + 37) % 60)}:${pad(f % 24)}` : tc; });
     const seg = Math.floor(Date.now() / 1000);
-    if (seg !== ultimoSeg) { ultimoSeg = seg; reloj.textContent = `BCN ${hora('Europe/Madrid')} · SCL ${hora('America/Santiago')}`; }
+    if (reloj && seg !== ultimoSeg) { ultimoSeg = seg; reloj.textContent = `BCN ${hora('Europe/Madrid')} · SCL ${hora('America/Santiago')}`; }
     requestAnimationFrame(cuadro);
   }
 })();
