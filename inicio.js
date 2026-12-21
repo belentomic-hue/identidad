@@ -237,7 +237,7 @@
   // líneas, nodos y tiempos: se calculan desde los puntos reales del retrato
   const svg = document.getElementById('lineas');
   const notas = [...hoja.querySelectorAll('.nota')];
-  const rec1 = hoja.querySelector('.rec-1'), rec2 = hoja.querySelector('.rec-2'), vertical = hoja.querySelector('.vertical');
+  const rec1 = hoja.querySelector('.rec-1'), rec2 = hoja.querySelector('.rec-2'), rec3 = hoja.querySelector('.rec-3'), vertical = hoja.querySelector('.vertical');
   const trazoRojo = hoja.querySelector('.t-rojo'), trazoAzul = hoja.querySelector('.t-azul');
   const TIEMPOS = ['12:48:19', '52:18:11', '02:28:54', '17:48:50', '92:28:54', '39:38:30'];
   function dibujarLineas(animar) {
@@ -274,6 +274,9 @@
       // regla horizontal a la altura de las manos, con cortes, como en una hoja técnica
       const ry = A.mano.y + h * .055;
       linea(`M${w * .62} ${ry} L${w * .7} ${ry} M${w * .715} ${ry} L${w * .74} ${ry} M${w * .755} ${ry} L${w - 28} ${ry}`);
+      // el tercer marco cuelga de la regla
+      const r3 = rec3.getBoundingClientRect(), x3 = r3.left + r3.width * .5;
+      linea(`M${x3} ${ry} L${x3} ${r3.top}`); nodo(x3, ry); tiempo(x3 + 8, ry - 8);
       vertical.style.left = (A.lentes.x + w * .3) + 'px'; vertical.style.top = (h * .3) + 'px';
     } else { notas[1].style.display = notas[2].style.display = 'none'; }
     svg.innerHTML = out.join('');

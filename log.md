@@ -81,3 +81,4 @@
 - Interacción: el cursor es una lupa (los puntos cercanos crecen y se tiñen de azul) y la cabeza lo sigue; una banda de tinta la recorre una vez al armarse; polvo que sube.
 - Portada: titular «BELÉN ■ TOMIC DISEÑO 2026», relojes BCN/SCL en vivo, dos marcos REC (club y refugio), anotaciones “OBSERVA” / “HACE” / “HABITA” unidas al cuerpo, índice de capítulos como libro de registro.
 - Ajuste: se quitan el sello negro del titular, «portafolio de diseño», «Barcelona — Santiago» y los relojes. Los capítulos van repartidos bajo el titular, solo con su número y nombre (sin cantidad de proyectos).
+- Se agregan una cita provisoria abajo a la izquierda (Instrument Serif itálica, comilla roja) y un tercer marco REC (02 · Azul Studio × Gimaguas) que cuelga de la regla a la derecha.
