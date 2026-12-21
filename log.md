@@ -85,3 +85,12 @@
 - Cita en una sola línea y más chica; firma «— Belén Tomic Torres».
 - Fluidez del índice: el nombre rueda dentro de su propia caja (sans → serif cursiva) sin cambiar de ancho, así nada se corre; los demás se atenúan; subrayado rojo que entra y sale por lados opuestos; sin retrasos una vez armada la portada.
 - Los marcos REC son enlaces a su proyecto (#club, #refugio, #azul): al pasar se colorean, se acercan y dicen «Ver proyecto →». Mientras el capítulo no exista, aparece un aviso «… · en construcción» junto al clic. La mira del cursor se abre en X sobre lo que se puede apretar.
+
+## 2026-12-21 · Relatos de proyecto · base común + A solas (etapas 1 y 2)
+- Base para todos los proyectos: `relato.css` + `relato.js` (cabecera con capítulos 01 Origen · 02 Mirada · 03 Proceso · 04 Resultado · 05 Cierre, separadores donde los puntos forman el nombre del capítulo y luego se los lleva el viento, apariciones palabra por palabra, texto a máquina, escenas fijas por pasos).
+- `a-solas.html`: el club cambió por completo y ahora es «A solas» (experiencia de 15 minutos en actos: noise, search, void, light). Contado como un cuento:
+  · Entrada: titular A — SOLAS, marco REC de la sala, ficha.
+  · 01 Origen: el problema (un mundo que no se calla; notificaciones con frases del guion que se multiplican y se apartan con el cursor), el encargo y el objetivo (documento a máquina con sello), la primera inclinación (foto de Belén en Barcelona + «un regalo al alma, sin pedirle nada a nadie»).
+  · 02 Mirada: la lupa que enfoca detalles de la multitud, notas de campo, el dato de los quince minutos (Wilson et al., Science, 2014) con reloj que descuenta, la mesa de señales unidas a «soledad voluntaria», «me miré a mí» (la niebla se va), y lo que entendí: «La gente no huye de estar sola. Huye de escucharse.»
+- En la portada, el primer marco ahora es A solas y lleva a su página: la foto crece hasta llenar la pantalla y en la página nueva se encoge hasta su marco.
+- Textos provisorios (sobre todo las notas de campo): Belén los reemplaza con sus observaciones reales.

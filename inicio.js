@@ -243,7 +243,21 @@
   // fotos e índice llevan a su proyecto; mientras no exista, avisa
   const aviso = hoja.querySelector('.aviso'); let avisoT = 0;
   hoja.querySelectorAll('.indice a, a.rec').forEach(a => a.addEventListener('click', e => {
-    const id = a.getAttribute('href').slice(1), destino = document.getElementById(id);
+    const href = a.getAttribute('href');
+    // un proyecto con página propia: la foto crece hasta llenar la pantalla y se entra
+    if (!href.startsWith('#')) {
+      e.preventDefault();
+      const img = a.querySelector('img'), r = (img || a).getBoundingClientRect();
+      try { sessionStorage.setItem('vuelo', JSON.stringify({ src: img ? img.getAttribute('src') : '' })); } catch (err) {}
+      if (reduce || !img) { location.href = href; return; }
+      const d = document.createElement('div');
+      Object.assign(d.style, { position: 'fixed', zIndex: 80, background: `#111 url(${img.getAttribute('src')}) center/cover`, left: r.left + 'px', top: r.top + 'px', width: r.width + 'px', height: r.height + 'px' });
+      document.body.appendChild(d);
+      d.animate([{ left: r.left + 'px', top: r.top + 'px', width: r.width + 'px', height: r.height + 'px' }, { left: '0px', top: '0px', width: innerWidth + 'px', height: innerHeight + 'px' }],
+        { duration: 750, easing: 'cubic-bezier(.65,0,.25,1)', fill: 'forwards' }).onfinish = () => { location.href = href; };
+      return;
+    }
+    const id = href.slice(1), destino = document.getElementById(id);
     if (destino) return;                         // cuando el capítulo exista, el enlace funciona solo
     e.preventDefault();
     const nombre = a.querySelector('.i-t span') ? a.querySelector('.i-t span').textContent : a.getAttribute('aria-label').replace('Ver ', '');
