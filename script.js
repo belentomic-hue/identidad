@@ -39,7 +39,10 @@
     pS += (pReal - pS) * (reduce ? 1 : 1 - Math.exp(-dt * 5.5));   // scroll con inercia
     const p = pS;
     const mobile = innerWidth < 820;
-    const entrada = reduce ? 1 : outQuart((t - .2) / 1.1);
+      // la portada parte cuando termina la carga (carga.js): ahí entra el texto
+    const C = window.Carga, tE = C ? C.tEntrada : 0;
+    const tv = now / 1000 - tE;                                 // segundos desde que entró la portada
+    const entrada = reduce ? 1 : outQuart(tv / 1.1);
 
     // Textos: cada línea sube desde su máscara, una tras otra; al irse suben y se desvanecen
     frases.forEach((f, i) => {
@@ -53,12 +56,12 @@
       });
       if (f.nota) { const e = outQuart(clamp((vin - .35) / .65)); f.nota.style.opacity = e; f.nota.style.transform = `translateY(${(1 - e) * 14}px)`; }
     });
-    bajar.style.opacity = (1 - ss(.01, .05, p)) * ss(.9, 1.6, t);
+    bajar.style.opacity = (1 - ss(.01, .05, p)) * ss(.9, 1.6, tv);
     eti.style.opacity = 1 - ss(.9, .98, p);   // al final de la portada deja paso al club
 
     // Avatar: visible solo mientras dura la portada
     const visible = scrollY < total + innerHeight * .2;
-    canvas.style.opacity = visible && !A.suelta ? Math.min(entrada * 1.3, 1) : 0;   // A.suelta: ya soltó sus puntos (club.js)
+    canvas.style.opacity = visible && !A.suelta && (!C || C.armando) ? 1 : 0;   // se ve desde que empieza a armarse   // A.suelta: ya soltó sus puntos (club.js)
     if (visible) {
       const cerca = 1 - ss(.06, .36, p);                       // cintura → cuerpo entero
       const u = clamp((p - .38) / .58);                        // caminata
@@ -80,8 +83,8 @@
 
       // Saludo: levanta la mano al llegar y cada 7 s mientras dice «Hola»
       const enHola = 1 - ss(.12, .2, p);
-      const ciclo = (t - 1.2) % 7;
-      const quiereSaludar = !reduce && t > 1.2 && ciclo < 2.4 ? enHola : 0;
+      const ciclo = (tv - .6) % 7;
+      const quiereSaludar = !reduce && tv > .6 && ciclo < 2.4 ? enHola : 0;
       saludo += (quiereSaludar - saludo) * (1 - Math.exp(-dt * (quiereSaludar > saludo ? 6 : 4)));
       if (saludo > .001) {
         const g = saludo, ola = Math.sin(t * 9);

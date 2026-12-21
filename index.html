@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es" class="cargando">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -12,6 +12,17 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
+<!-- ============ CARGA ============
+     Una rueda de puntos de 0 a 100 %; al llegar dice «Hola» y sus puntos vuelan a armar el avatar (carga.js). -->
+<div class="carga" id="carga" role="status" aria-label="Cargando el portafolio">
+  <div class="c-rueda">
+    <div class="c-puntos" aria-hidden="true"></div>
+    <p class="c-num"><b>0</b><small>%</small></p>
+  </div>
+  <p class="c-voz">Cargando</p>
+  <p class="c-firma">Belén Tomic <span>Portafolio de diseño · 2026</span></p>
+</div>
 
 <header class="menu">
   <a class="marca" href="#inicio">Belén Tomic</a>
@@ -283,6 +294,7 @@
 </div>
 <div class="cursor-x" aria-hidden="true"><i></i><i></i></div>
 
+<script src="carga.js"></script>
 <script src="three.min.js"></script>
 <script src="avatar.js"></script>
 <script src="script.js"></script>

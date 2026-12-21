@@ -21,24 +21,33 @@ window.Avatar = (() => {
   const LUZ = new T.Vector3(-.55, .85, .65).normalize();
   const pointMat = new T.ShaderMaterial({
     transparent: true, depthWrite: false, depthTest: true,
-    uniforms: { uSize: { value: 15 }, uPix: { value: renderer.getPixelRatio() }, uLight: { value: new T.Vector3() }, uMax: { value: 7 } },
+    uniforms: { uSize: { value: 15 }, uPix: { value: renderer.getPixelRatio() }, uLight: { value: new T.Vector3() }, uMax: { value: 7 }, uArma: { value: 1 } },
     vertexShader: `
       attribute float aTone; attribute float aRand; attribute float aRim; attribute float aFuzz; attribute float aSz;
-      uniform float uSize; uniform float uPix; uniform vec3 uLight; uniform float uMax;
+      uniform float uSize; uniform float uPix; uniform vec3 uLight; uniform float uMax; uniform float uArma;
       varying float vShow; varying float vTone;
       void main(){
         vec3 n = normalize(normalMatrix * normal);
-        vec4 mv = modelViewMatrix * vec4(position + normal * (0.006 + aFuzz), 1.0);
+        // Armado (al terminar la carga): cada punto llega desde la nube, con su propio retraso y un giro suave
+        float dl = fract(aRand * 13.73 + aSz * 3.1) * 0.55;
+        float k = clamp((uArma - dl) / 0.45, 0.0, 1.0);
+        float e = 1.0 - pow(1.0 - k, 3.0);
+        vec3 dir = normalize(vec3(sin(aRand * 311.7), cos(aRand * 173.3) * 0.7 + 0.35, sin(aRand * 97.1 + 1.3)));
+        vec3 base = position + normal * (0.006 + aFuzz);
+        vec3 p = mix(base + dir * (1.0 + fract(aRand * 57.3) * 1.5), base, e);
+        float g = (1.0 - e) * 2.2, cg = cos(g), sg = sin(g);
+        p.xz = mat2(cg, -sg, sg, cg) * p.xz;
+        vec4 mv = modelViewMatrix * vec4(p, 1.0);
         vec3 v = normalize(-mv.xyz);
         float ndv = dot(n, v);
         float lam = max(dot(n, uLight), 0.0);
         float rim = pow(1.0 - abs(ndv), 2.2);
         float tone = aTone + (1.0 - lam) * 0.2 * (1.0 - aTone * 0.7) + rim * 0.62 * aRim;
-        vShow = (ndv > -0.08 && aRand < tone) ? 1.0 : 0.0;
+        vShow = (k > 0.0 && (ndv > -0.08 || k < 0.98) && aRand < tone) ? 1.0 : 0.0;
         vTone = tone;
         gl_Position = projectionMatrix * mv;
         float s = uSize * (0.55 + aSz * 0.9) * (0.85 + clamp(tone, 0.0, 1.0) * 0.35) * uPix / -mv.z;
-        gl_PointSize = vShow > 0.5 ? min(s, uMax * uPix) : 0.0;
+        gl_PointSize = vShow > 0.5 ? min(s, uMax * uPix) * (0.45 + 0.55 * e) : 0.0;
       }`,
     fragmentShader: `
       varying float vShow; varying float vTone;
@@ -265,5 +274,12 @@ window.Avatar = (() => {
     pointMat.uniforms.uMax.value = mix(5, 4.4, e);
     renderer.render(scene, camera);
   }
-  return { M, R, pose, raiz, sombra, render, canvas: renderer.domElement, puntos: () => totalPts };
+  // dónde queda el pecho del avatar en la pantalla (px): ahí llegan los puntos de la rueda de carga
+  const _v = new T.Vector3();
+  function centro() {
+    raiz.updateMatrixWorld(); _v.set(0, 1.35, 0).applyMatrix4(raiz.matrixWorld).project(camera);
+    return { x: (_v.x + 1) / 2 * innerWidth, y: (1 - _v.y) / 2 * innerHeight };
+  }
+  const armar = v => { pointMat.uniforms.uArma.value = v; };
+  return { M, R, pose, raiz, sombra, render, centro, armar, canvas: renderer.domElement, puntos: () => totalPts };
 })();

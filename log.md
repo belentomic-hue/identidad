@@ -65,3 +65,10 @@
 - Contador de pasos (01 / 09) junto a la barra.
 - Club en 9 pasos: el modelo 3D y las plantas pasan a «07 · Resultado»; el cierre a pantalla completa queda para el video.
 - Refugio en 9 pasos: lugar, usuario, tensión, traducir (envolver/contraer/proyectar), analogías, construir, resultado (maqueta) y cierre.
+
+## 2026-12-21 · Etapa 1 · Carga y portada
+- Nuevo `carga.js`: rueda de 60 puntos que se llena de 0 a 100 % siguiendo la carga real (three.js, avatar, fuentes, load), con un mínimo de ~2,3 s. Gira lento; cada punto se enciende con un pequeño salto.
+- Al 100 %: el número se va, la rueda dice «Hola», sus puntos vuelan en arco al pecho del avatar (Avatar.centro()).
+- El avatar se arma desde una nube de puntos (uniform uArma en avatar.js: cada punto llega con su retraso y un giro suave).
+- A mitad del armado entran el texto de la portada y el menú, en orden (html.cargando → sin scroll ni menú mientras carga).
+- script.js toma el tiempo de la portada desde Carga.tEntrada (saludo, «Bajar», entrada de líneas).
